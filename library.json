@@ -7091,24 +7091,32 @@
     "chapters": "75"
   },
   {
-    "id": "0023fea6c8",
     "title": "The Nightmare of Fabrication",
     "author": "Yoshitoshi ABe",
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/5461.jpg",
     "synopsis": "The Nightmare of Fabrication is a beautifully drawn full-color manga from Yoshitoshi ABe. The 18 page short story can be found in the Lain Omnipresence in Wired artbook. The manga serves as the missing \"Dc1029\" file from the game and appears to take place in the same continuity as the game, although there are elements of the anime as well.",
     "volumes": "",
+    "chapters": "1",
     "demographic": "seinen",
+    "pubStatus": "finished",
+    "readingStatus": "read",
+    "rating": 3,
     "genres": [
       "psychological"
     ],
-    "readingStatus": "read",
-    "rating": 3,
-    "tags": [],
+    "tags": [
+      "lain"
+    ],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "0023fea6c8",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "1"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "",
+    "reread": false
   },
   {
     "id": "4a6eb04b78",
