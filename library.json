@@ -5647,21 +5647,32 @@
     "chapters": "108"
   },
   {
-    "id": "63a3745a39",
-    "title": "Rainbow Days - Nijiiro Days",
-    "author": "",
-    "cover": "",
-    "synopsis": "",
-    "volumes": "",
-    "demographic": "",
-    "genres": [],
+    "title": "Rainbow Days",
+    "author": "Minami Mizuno",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx69291-yQARtQPdSsb6.png",
+    "synopsis": "Nijiiro Days follows the daily lives of four high school boys: the hopeless romantic Natsuki Hashiba, the sadist Keiichi Katakura, the playboy Tomoya Matsunaga, and the smart otaku Tsuyoshi Naoe. Even while constantly struggling in their studies, they spend their days goofing around and having romantic misadventures.\n\n\n\nOn Christmas Eve, however, Natsuki is dumped by his girlfriend. While cryin…",
+    "volumes": "16",
+    "chapters": "80",
+    "demographic": "shoujo",
+    "pubStatus": "finished",
     "readingStatus": "not-read",
     "rating": 0,
+    "genres": [
+      "comedy",
+      "romance",
+      "slice of life"
+    ],
     "tags": [],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "63a3745a39",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "",
+    "reread": false
   },
   {
     "id": "82143c7d47",
