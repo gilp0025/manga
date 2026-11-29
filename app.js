@@ -946,8 +946,8 @@ function removeChip(type, i) { getList(type).splice(i, 1); renderTagChips(type);
 // ── Tag/Genre Manager ──
 function openTagManager(type) {
   tagManagerType = type;
-  const titles = { genres: 'Edit Genres', tags: 'Edit Tags', themes: 'Edit Themes' };
-  document.getElementById('tagManagerTitle').textContent = titles[type] || 'Edit Tags';
+  const titles = { genres: 'Edit Genres', themes: 'Edit Themes' };
+  document.getElementById('tagManagerTitle').textContent = titles[type] || 'Edit';
   renderTagManagerList();
   document.getElementById('tagManagerModal').classList.add('open');
 }
