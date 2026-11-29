@@ -2616,7 +2616,11 @@
     "readingStatus": "read",
     "rating": 4,
     "genres": [
-      "slice of life",
+      "slice of life"
+    ],
+    "themes": [
+      "cozy",
+      "low stakes",
       "coming of age"
     ],
     "lgbtq": [
@@ -2624,11 +2628,7 @@
     ],
     "id": "be4c71180d",
     "dateAdded": "2026-11-27",
-    "titleRomaji": "Uchi no Musuko wa Tabun Gay",
-    "themes": [
-      "cozy",
-      "low stakes"
-    ]
+    "titleRomaji": "Uchi no Musuko wa Tabun Gay"
   },
   {
     "id": "a560639831",
