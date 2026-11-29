@@ -177,7 +177,7 @@
         <div class="form-group" style="flex:1;">
           <label class="form-label">Tags (press enter to add)</label>
           <div class="tags-input-wrap" id="tagsWrap" onclick="document.getElementById('tagsInput').focus()">
-            <input type="text" class="tags-input" id="tagsInput" placeholder="e.g. lgbtq+, mental health…" onkeydown="handleTagKey(event,'tags')" oninput="showTagSuggestions('tags')" autocomplete="off">
+            <input type="text" class="tags-input" id="tagsInput" placeholder="e.g. laptop, kobo, hd…" onkeydown="handleTagKey(event,'tags')" oninput="showTagSuggestions('tags')" autocomplete="off">
           </div>
           <div class="tag-suggestions" id="tagsSuggestions"></div>
         </div>
@@ -215,10 +215,6 @@
         </div>
       </div>
 
-      <div class="form-group">
-        <label class="form-label">Notes</label>
-        <textarea class="form-textarea" id="mangaNotes" placeholder="personal notes…" style="min-height:60px;"></textarea>
-      </div>
     </div>
     <div id="formError" style="padding:0 1.5rem;font-size:0.8rem;color:var(--accent);display:none;"></div>
     <div class="modal-actions">

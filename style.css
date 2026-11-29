@@ -273,6 +273,25 @@ body {
   box-shadow: var(--shadow-md);
 }
 
+/* Publication status badge on card */
+.card-pub-badge {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.15rem 0.4rem;
+  border-radius: 3px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.card-pub-badge.ongoing { background: var(--amber-light); color: var(--amber); }
+.card-pub-badge.finished { background: var(--green-light); color: var(--green); }
+.card-pub-badge.hiatus { background: var(--purple-light); color: var(--purple); }
+.card-pub-badge.cancelled { background: var(--gray-light); color: var(--gray); }
+
 /* Card left column: cover + stars stacked */
 .manga-card-left {
   flex-shrink: 0;
@@ -523,7 +542,7 @@ body {
 }
 
 .modal-header {
-  padding: 1.25rem 1.5rem;
+  padding: 1.25rem 1.5rem 0;
   border-bottom: 1px solid var(--border-light);
   display: flex;
   justify-content: space-between;
@@ -1100,11 +1119,15 @@ body {
 
 /* Alphabet bar */
 .alpha-bar {
-  padding: 0 2rem 0.75rem;
+  padding: 0.5rem 2rem 0.75rem;
   display: flex;
   flex-wrap: wrap;
   gap: 0.2rem;
   align-items: center;
+  position: sticky;
+  top: 3rem;
+  z-index: 9;
+  background: var(--bg);
 }
 
 .alpha-bar button {

@@ -19,7 +19,7 @@ let tagManagerType = 'tags'; // 'tags', 'genres', or 'themes'
 let currentAlphaFilter = null;
 let currentThemeFilter = null;
 let currentRatingFilter = null;
-let sidebarCollapsed = { demographic: false, representation: false, genre: false, themes: false, tags: false };
+let sidebarCollapsed = { demographic: false, representation: true, genre: true, themes: true, tags: true };
 
 // ── GitHub Storage ──
 function loadConfig() {
@@ -358,7 +358,11 @@ function renderManga() {
     ];
     const dropdownHtml = `<select class="status-dropdown ${stClass}" onclick="event.stopPropagation()" onchange="event.stopPropagation();quickStatus('${m.id}',this.value)">${statusOptions.map(o => `<option value="${o.val}"${m.readingStatus === o.val ? ' selected' : ''}>${o.label}</option>`).join('')}</select>`;
 
+    const pubBadgeLabels = { ongoing: 'ongoing', finished: 'finished', hiatus: 'hiatus', cancelled: 'cancelled' };
+    const pubBadgeHtml = m.pubStatus && pubBadgeLabels[m.pubStatus] ? `<span class="card-pub-badge ${m.pubStatus}">${pubBadgeLabels[m.pubStatus]}</span>` : '';
+
     return `<div class="manga-card" onclick="openDetail('${m.id}')">
+      ${pubBadgeHtml}
       <div class="manga-card-left">
         <div class="manga-cover-wrap">
           ${coverHtml}
@@ -675,7 +679,6 @@ function openAddModal() {
   document.getElementById('mangaDemographic').value = '';
   document.getElementById('mangaPubStatus').value = 'unknown';
   document.getElementById('mangaReadingStatus').value = 'not-read';
-  document.getElementById('mangaNotes').value = '';
   document.getElementById('lookupQuery').value = '';
   document.getElementById('lookupResults').innerHTML = '';
   resetRep();
@@ -703,7 +706,6 @@ function openEditModal(id) {
   document.getElementById('mangaDemographic').value = m.demographic || '';
   document.getElementById('mangaPubStatus').value = m.pubStatus || 'unknown';
   document.getElementById('mangaReadingStatus').value = m.readingStatus || 'not-read';
-  document.getElementById('mangaNotes').value = m.notes || '';
   document.getElementById('lookupQuery').value = '';
   document.getElementById('lookupResults').innerHTML = '';
   setRepValues('lgbtq', m.lgbtq || []);
@@ -736,7 +738,6 @@ function saveManga() {
     genres: [...currentGenres],
     tags: [...currentTags],
     themes: [...currentThemes],
-    notes: document.getElementById('mangaNotes').value.trim(),
     lgbtq: getRepValues('lgbtq'),
     disability: getRepValues('disability'),
   };
@@ -1053,7 +1054,6 @@ function openDetail(id) {
     </div>
     <div class="detail-section"><div class="detail-section-label">Representation</div>${repEditor}</div>
     <div class="detail-section"><div class="detail-section-label">Reading Dates</div>${datesHtml}</div>
-    ${m.notes ? `<div class="detail-section"><div class="detail-section-label">Notes</div><div class="detail-synopsis" style="white-space:pre-wrap;">${escHtml(m.notes)}</div></div>` : ''}
   `;
   document.getElementById('detailModal').classList.add('open');
 }
