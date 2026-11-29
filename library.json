@@ -5688,24 +5688,33 @@
     "titleRomaji": "Peach Girl NEXT"
   },
   {
-    "id": "2930de385a",
     "title": "Perfect World",
-    "author": "Mayonnaise.",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/53691.jpg",
-    "synopsis": "",
-    "volumes": "1",
-    "demographic": "",
-    "genres": [
-      "hentai"
-    ],
+    "author": "Rie Aruga",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx93433-m98G6v1DRvtH.png",
+    "synopsis": "26-year-old Tsugumi Kawana reunites with her first crush from high school, Itsuki Ayukawa, at a get-together between an architecture firm and the interior design company she works at. He sends her heart aflutter, until she realizes he's now disabled, and in a wheelchair. At first she feels she couldn't date a guy in a wheelchair, but then her feelings begin to change...\n\n\n\n(Source: Kodansha USA)",
+    "volumes": "12",
+    "chapters": "59",
+    "demographic": "josei",
+    "pubStatus": "finished",
     "readingStatus": "not-read",
     "rating": 0,
+    "genres": [
+      "hentai",
+      "drama",
+      "romance",
+      "slice of life"
+    ],
     "tags": [],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "2930de385a",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "titleRomaji": "Perfect World"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "Perfect World",
+    "reread": false
   },
   {
     "id": "8dc5344bc0",
