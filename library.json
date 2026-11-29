@@ -5387,7 +5387,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "69",
-    "titleRomaji": "Sachi-iro no One Room"
+    "titleRomaji": "Sachi-iro no One Room",
+    "disability": [
+      "mental health"
+    ]
   },
   {
     "id": "30add27e8e",
