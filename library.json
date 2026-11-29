@@ -3299,31 +3299,36 @@
     ]
   },
   {
-    "id": "be4c71180d",
     "title": "I Think Our Son is Gay",
     "author": "Okura",
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx110439-fEYyhFVppzFk.jpg",
     "synopsis": "Despite belonging to a family of four, the Aoyama residence is typically home to three due to father Akiyoshi's job. While he's away at work, mom Tomoko and her two beloved sons Hiroki and Yuri go about their everyday lives--going to school, making dinner, doing homework, etc. But now that Hiroki's in his first year of high school, his thoughts are turning ever so slightly to sex and romance...…",
     "volumes": "5",
+    "chapters": "104",
     "demographic": "josei",
-    "genres": [
-      "slice of life"
-    ],
+    "pubStatus": "finished",
     "readingStatus": "read",
     "rating": 4,
+    "genres": [
+      "slice of life",
+      "coming of age"
+    ],
     "tags": [
       "cozy",
       "low stakes"
     ],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
-    "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "104",
-    "titleRomaji": "Uchi no Musuko wa Tabun Gay",
     "lgbtq": [
       "gay"
-    ]
+    ],
+    "disability": [],
+    "id": "be4c71180d",
+    "dateAdded": "2026-11-27",
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "Uchi no Musuko wa Tabun Gay",
+    "reread": false
   },
   {
     "id": "a560639831",
