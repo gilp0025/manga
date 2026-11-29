@@ -3688,26 +3688,33 @@
     "titleRomaji": "Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen"
   },
   {
-    "id": "d3c677842e",
-    "title": "Kaiju No. 8",
-    "author": "Kizuku Watanabe, Naoya Matsumoto",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx177806-FJZ4FLhWjRzX.jpg",
-    "synopsis": "A comedic spin-off about the off-duty activities of Defense Corps members.",
-    "volumes": "",
+    "title": "Kaiju No.8",
+    "author": "Naoya Matsumoto",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx120760-MtXvMgujLBpe.jpg",
+    "synopsis": "A man working a job far removed from his childhood dreams gets wrapped up in an unexpected situation…! Becoming a monster, he aims once again to fulfill his lifelong dream…!\n\n\n\n(Source: MANGA Plus)\n\n\n\nNote:\n\n- Nominated for the 14th Manga Taisho Award in 2021.\n\n- Winner of the 7th Next Manga Award in the Web Manga Category in 2021.",
+    "volumes": "16",
+    "chapters": "129",
     "demographic": "shounen",
+    "pubStatus": "finished",
+    "readingStatus": "not-read",
+    "rating": 0,
     "genres": [
       "comedy",
       "sci-fi",
-      "slice of life"
+      "slice of life",
+      "action"
     ],
-    "readingStatus": "not-read",
-    "rating": 0,
     "tags": [],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "d3c677842e",
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing",
-    "titleRomaji": "Kaijuu 8-gou: RELAX"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "Kaijuu 8-gou: RELAX",
+    "reread": false
   },
   {
     "id": "010dd082c6",
