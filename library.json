@@ -3841,7 +3841,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "KING GOLF"
   },
   {
     "id": "90c910ba99",
@@ -3863,7 +3864,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "37"
+    "chapters": "37",
+    "titleRomaji": "Limbo the King"
   },
   {
     "id": "cfd8325fb2",
@@ -3884,7 +3886,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "60"
+    "chapters": "60",
+    "titleRomaji": "Watashi ga Motete Dousunda"
   },
   {
     "id": "7f26b5c346",
@@ -3906,7 +3909,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "40"
+    "chapters": "40",
+    "titleRomaji": "Kobato."
   },
   {
     "id": "254efbe1e4",
@@ -3928,7 +3932,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "537"
+    "chapters": "537",
+    "titleRomaji": "Komi-san wa, Komyushou desu."
   },
   {
     "id": "849f504cca",
@@ -3951,7 +3956,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "42"
+    "chapters": "42",
+    "titleRomaji": "Kore wa Ai de, Koi ja Nai"
   },
   {
     "id": "265d059ad9",
@@ -3973,7 +3979,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "174"
+    "chapters": "174",
+    "titleRomaji": "Kotarou wa Hitorigurashi"
   },
   {
     "id": "2b93f84ad1",
@@ -3995,7 +4002,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "158"
+    "chapters": "158",
+    "titleRomaji": "Kubo-san wa Mob wo Yurusanai"
   },
   {
     "id": "fd8ca192ea",
@@ -4016,7 +4024,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "219"
+    "chapters": "219",
+    "titleRomaji": "Kurosagi"
   },
   {
     "id": "96cb5a7884",
@@ -4039,7 +4048,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "16"
+    "chapters": "16",
+    "titleRomaji": "Kagen no Tsuki"
   },
   {
     "title": "Let's Do It Already!",
@@ -4048,7 +4058,7 @@
     "synopsis": "His rule: No sexual relations until age 18! Her rule: No rules.\n\n\n\nFree-spirited Yuri Hasegawa and straitlaced Keiichiro Katsuragi have fallen in love. But his elite political family—which has produced a long line of prime ministers—does not allow male descendants to engage in any sexual relations until they are 18. Can the physically affectionate Yuri and rule-abiding Keiichiro keep their rela…",
     "volumes": "9",
     "chapters": "54",
-    "demographic": "",
+    "demographic": "shoujo",
     "pubStatus": "finished",
     "readingStatus": "not-read",
     "rating": 0,
@@ -4064,7 +4074,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": ""
+    "titleRomaji": "Hayaku Shitai Futari"
   },
   {
     "id": "749e560598",
@@ -4086,7 +4096,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "67"
+    "chapters": "67",
+    "titleRomaji": "Liar Liar"
   },
   {
     "title": "Liar Satsuki Can See Death",
@@ -4095,7 +4106,7 @@
     "synopsis": "\"You... are going to die tomorrow.\"\n\n\n\nSatsuki Minazuki, 16 years old. Apart from being antisocial and declaring the death of her classmates, she is a normal second-year high school student. Her nickname is \"Liar Satsuki.\" However, her eyes alone are abnormal. What she is gazing at is...\n\n\n\n(Source: Shogakukan, translated)\n\n\n\nNote: Includes one extra chapter.",
     "volumes": "9",
     "chapters": "84",
-    "demographic": "",
+    "demographic": "shounen",
     "pubStatus": "finished",
     "readingStatus": "read",
     "rating": 1,
@@ -4113,7 +4124,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": ""
+    "titleRomaji": "Usotsuki Satsuki wa Shi ga Mieru"
   },
   {
     "id": "19c0366595",
@@ -4135,7 +4146,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "71"
+    "chapters": "71",
+    "titleRomaji": "Liar x Liar"
   },
   {
     "id": "5ecda69de5",
@@ -4155,7 +4167,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "11"
+    "chapters": "11",
+    "titleRomaji": "Life"
   },
   {
     "id": "a4915b9ae1",
@@ -4175,7 +4188,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Uramichi Oniisan"
   },
   {
     "id": "d69d28de42",
@@ -4196,7 +4210,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "1"
+    "chapters": "1",
+    "titleRomaji": "Look Back"
   },
   {
     "id": "c06de9c747",
@@ -4218,7 +4233,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "72"
+    "chapters": "72",
+    "titleRomaji": "Lovely★Complex"
   },
   {
     "id": "bcda7fea06",
@@ -4239,7 +4255,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "48"
+    "chapters": "48",
+    "titleRomaji": "Omoi, Omoware, Furi, Furare"
   },
   {
     "id": "541469f7b5",
@@ -4261,7 +4278,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "102"
+    "chapters": "102",
+    "titleRomaji": "Koroshi Ai"
   },
   {
     "id": "15c8b8930b",
