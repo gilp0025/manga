@@ -1988,26 +1988,35 @@
     "titleRomaji": "Dungeon Meshi"
   },
   {
-    "id": "015cefa506",
-    "title": "Demon Slayer - Kimetsu No Yaiba",
-    "author": "Natsuki Hokami, Koyoharu Gotouge",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx136382-MbpgvJ8eBy4d.jpg",
-    "synopsis": "Zenitsu is late for class, and the only thing between him and Giyu’s bamboo sword is one good excuse. Next, when Inosuke, Murata, and Zenitsu fail their midterm, they must endure the harshest math lesson of their lives. Then there’s Uzui’s explosive art class, Nezuko’s first cavity, and Rengoku’s forbidden pizza!\n\n\n\n(Source: VIZ Media)\n\n\n\nNote: Includes six extra chapters.",
-    "volumes": "6",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "author": "Koyoharu Gotouge",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx87216-c9bSNVD10UuD.png",
+    "synopsis": "The setting is Taisho era Japan. Tanjirou is a kindhearted young boy who lived peacefully with his family as a coal seller. Their normal life changes completely when his family is slaughtered by demons. The only other survivor, Tanjirou's younger sister Nezuko, has become a ferocious demon. In order to return Nezuko to normal and get revenge on the demon that killed their family, the two of the…",
+    "volumes": "23",
+    "chapters": "207",
     "demographic": "shounen",
-    "genres": [
-      "comedy",
-      "slice of life"
-    ],
+    "pubStatus": "finished",
     "readingStatus": "not-read",
     "rating": 0,
+    "genres": [
+      "comedy",
+      "slice of life",
+      "action",
+      "adventure",
+      "drama",
+      "supernatural"
+    ],
     "tags": [],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "015cefa506",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "36",
-    "titleRomaji": "Kimetsu Gakuen!"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "Kimetsu Gakuen!",
+    "reread": false
   },
   {
     "id": "adeb7ebcc4",
