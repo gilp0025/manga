@@ -1958,7 +1958,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "58"
+    "chapters": "58",
+    "titleRomaji": "Deadman Wonderland"
   },
   {
     "id": "c675e9924d",
@@ -1983,7 +1984,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "111"
+    "chapters": "111",
+    "titleRomaji": "Dungeon Meshi"
   },
   {
     "id": "015cefa506",
@@ -2004,7 +2006,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "36"
+    "chapters": "36",
+    "titleRomaji": "Kimetsu Gakuen!"
   },
   {
     "id": "adeb7ebcc4",
@@ -2024,7 +2027,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "32"
+    "chapters": "32",
+    "titleRomaji": "Shouwa Genroku Rakugo Shinjuu"
   },
   {
     "id": "80d4b8b4ca",
@@ -2049,7 +2053,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "299"
+    "chapters": "299",
+    "titleRomaji": "Domestic na Kanojo"
   },
   {
     "id": "77523db09d",
@@ -2069,7 +2074,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Mystery to Iu Nakare"
   },
   {
     "id": "989b71c573",
@@ -2092,7 +2098,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "189"
+    "chapters": "189",
+    "titleRomaji": "Ijiranaide, Nagatoro-san"
   },
   {
     "id": "c2c1b728a4",
@@ -2119,7 +2126,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "191"
+    "chapters": "191",
+    "titleRomaji": "Dorohedoro"
   },
   {
     "id": "6396781e82",
@@ -2142,7 +2150,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "19"
+    "chapters": "19",
+    "titleRomaji": "Dororo"
   },
   {
     "id": "1335d074c5",
@@ -2163,7 +2172,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "28"
+    "chapters": "28",
+    "titleRomaji": "Doubt!!"
   },
   {
     "title": "Doughnuts under a Crescent Moon",
@@ -2195,7 +2205,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": "",
+    "titleRomaji": "Kaketa Tsuki to Doughnuts",
     "reread": false
   },
   {
@@ -2219,7 +2229,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "236"
+    "chapters": "236",
+    "titleRomaji": "Dr. STONE"
   },
   {
     "id": "cf3204181a",
@@ -2244,7 +2255,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "63"
+    "chapters": "63",
+    "titleRomaji": "Hyouryuu Net Cafe"
   },
   {
     "id": "bbcf719fc8",
@@ -2267,7 +2279,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "22"
+    "chapters": "22",
+    "titleRomaji": "Durarara!!"
   },
   {
     "id": "4212ac8a00",
@@ -2292,7 +2305,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "113"
+    "chapters": "113",
+    "titleRomaji": "Elfen Lied"
   },
   {
     "title": "Even Though We're Adults",
@@ -2322,7 +2336,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": "",
+    "titleRomaji": "Otona ni Nattemo",
     "reread": false
   },
   {
@@ -2345,7 +2359,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "87"
+    "chapters": "87",
+    "titleRomaji": "Fate/stay night"
   },
   {
     "id": "3ae5167fbe",
@@ -2366,7 +2381,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Fate/stay night [Heaven's Feel]"
   },
   {
     "id": "d0907c3c92",
@@ -2389,7 +2405,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "305"
+    "chapters": "305",
+    "titleRomaji": "Enen no Shouboutai"
   },
   {
     "id": "7e5c095ab6",
@@ -2411,7 +2428,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "26"
+    "chapters": "26",
+    "titleRomaji": "Agui Kkot"
   },
   {
     "id": "5ffe67a8cd",
