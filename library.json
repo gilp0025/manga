@@ -7570,7 +7570,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "45"
+    "chapters": "45",
+    "titleRomaji": "Suijin no Hanayome"
   },
   {
     "title": "The World's Greatest First Love",
@@ -7596,7 +7597,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": ""
+    "titleRomaji": "Sekaiichi Hatsukoi: Onodera Ritsu no Baai"
   },
   {
     "id": "83686a2a8f",
@@ -7616,7 +7617,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "9"
+    "chapters": "9",
+    "titleRomaji": "Suitei Chijo"
   },
   {
     "id": "c3e0f120c9",
@@ -7638,7 +7640,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "15"
+    "chapters": "15",
+    "titleRomaji": "Time Paradox Ghostwriter"
   },
   {
     "id": "6f5d7520f2",
@@ -7659,7 +7662,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "17"
+    "chapters": "17",
+    "titleRomaji": "Kuchiutsusu"
   },
   {
     "id": "8ab3cb172b",
@@ -7683,7 +7687,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Jibaku Shounen Hanako-kun"
   },
   {
     "id": "37555ae254",
@@ -7707,7 +7712,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "144"
+    "chapters": "144",
+    "titleRomaji": "Tokyo Ghoul"
   },
   {
     "id": "b228bff1b3",
@@ -7730,7 +7736,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "7"
+    "chapters": "7",
+    "titleRomaji": "Tokyo Ghoul: Jack"
   },
   {
     "id": "e087a61c15",
@@ -7755,7 +7762,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "181"
+    "chapters": "181",
+    "titleRomaji": "Tokyo Ghoul:re"
   },
   {
     "id": "d07f449fde",
@@ -7778,7 +7786,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "279"
+    "chapters": "279",
+    "titleRomaji": "Tokyo卍Revengers"
   },
   {
     "id": "4d0cc9d967",
@@ -7801,7 +7810,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "93"
+    "chapters": "93",
+    "titleRomaji": "Itou Junji Kyoufu Manga Collection"
   },
   {
     "id": "f272b0404f",
@@ -7822,7 +7832,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Toradora!"
   },
   {
     "id": "95769d5e5d",
@@ -7845,7 +7856,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "244"
+    "chapters": "244",
+    "titleRomaji": "Undead Unluck"
   },
   {
     "id": "763b210c1f",
@@ -7866,7 +7878,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "12"
+    "chapters": "12",
+    "titleRomaji": "Ura Peach Girl"
   },
   {
     "id": "c61245e6f2",
@@ -7891,7 +7904,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "20"
+    "chapters": "20",
+    "titleRomaji": "Uzumaki"
   },
   {
     "id": "37b9820ea2",
@@ -7913,7 +7927,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "224"
+    "chapters": "224",
+    "titleRomaji": "Vinland Saga"
   },
   {
     "id": "e3b63b8f5e",
@@ -7935,7 +7950,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "26"
+    "chapters": "26",
+    "titleRomaji": "Ohayou, Ibarahime"
   },
   {
     "id": "87af8bde21",
@@ -7959,7 +7975,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "8"
+    "chapters": "8",
+    "titleRomaji": "Watashitachi no Shiawase na Jikan"
   },
   {
     "id": "36dd81e45d",
@@ -7981,7 +7998,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "74"
+    "chapters": "74",
+    "titleRomaji": "Bokura ga Ita"
   },
   {
     "id": "e81ed5a1f7",
@@ -8003,7 +8021,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "40"
+    "chapters": "40",
+    "titleRomaji": "Okaeri Alice"
   },
   {
     "id": "9c207b2794",
