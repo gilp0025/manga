@@ -3308,7 +3308,9 @@
     ],
     "readingStatus": "read",
     "rating": 4,
-    "tags": [],
+    "tags": [
+      "cozy"
+    ],
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
