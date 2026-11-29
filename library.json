@@ -5689,7 +5689,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished"
+    "pubStatus": "finished",
+    "titleRomaji": "Perfect World"
   },
   {
     "id": "8dc5344bc0",
@@ -5709,7 +5710,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "5"
+    "chapters": "5",
+    "titleRomaji": "Pink to Mameshiba"
   },
   {
     "id": "b6507b7d62",
@@ -5732,7 +5734,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "28"
+    "chapters": "28",
+    "titleRomaji": "Planetes"
   },
   {
     "id": "674248bf66",
@@ -5756,7 +5759,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "58"
+    "chapters": "58",
+    "titleRomaji": "Platinum End"
   },
   {
     "id": "ea8dbc7900",
@@ -5780,7 +5784,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "65"
+    "chapters": "65",
+    "titleRomaji": "PLUTO"
   },
   {
     "id": "3ea1d55aff",
@@ -5802,7 +5807,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "207"
+    "chapters": "207",
+    "titleRomaji": "Hakozume: Kouban Joshi no Gyakushuu"
   },
   {
     "id": "a6c6b2ccca",
@@ -5823,7 +5829,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Itsuwari no Freja"
   },
   {
     "id": "8eef0d702a",
@@ -5848,7 +5855,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "181"
+    "chapters": "181",
+    "titleRomaji": "Yakusoku no Neverland"
   },
   {
     "id": "040f2522bb",
@@ -5870,7 +5878,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "108"
+    "chapters": "108",
+    "titleRomaji": "Queen's Quality"
   },
   {
     "title": "Rainbow Days",
@@ -5897,7 +5906,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": "",
+    "titleRomaji": "Nijiiro Days",
     "reread": false
   },
   {
@@ -5920,7 +5929,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Ousama Ranking"
   },
   {
     "id": "ab8c5bb623",
@@ -5946,7 +5956,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Re:Zero kara Hajimeru Isekai Seikatsu"
   },
   {
     "id": "a120319d44",
@@ -5970,7 +5981,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "99"
+    "chapters": "99",
+    "titleRomaji": "Sora wa Akai Kawa no Hotori"
   },
   {
     "id": "1c6aa3d257",
@@ -5992,7 +6004,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "41"
+    "chapters": "41",
+    "titleRomaji": "Renai Shijou Shugi"
   },
   {
     "id": "e2c7a691ce",
@@ -6013,7 +6026,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Kanojo, Hitomishirimasu"
   },
   {
     "id": "8d2651a34e",
@@ -6035,7 +6049,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Kanojo, Okarishimasu"
   },
   {
     "id": "85e8d2311f",
@@ -6057,7 +6072,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Kanojo, Okarishimasu"
   },
   {
     "id": "260ff171b5",
@@ -6079,7 +6095,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "78"
+    "chapters": "78",
+    "titleRomaji": "Baraou no Souretsu"
   },
   {
     "id": "84e53ccdcf",
@@ -6100,7 +6117,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "14"
+    "chapters": "14",
+    "titleRomaji": "River's Edge"
   },
   {
     "id": "256e67afc0",
@@ -6122,7 +6140,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "19"
+    "chapters": "19",
+    "titleRomaji": "Kakeochi Girl"
   },
   {
     "id": "b2f3a6353d",
