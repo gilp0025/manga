@@ -5231,7 +5231,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "1"
+    "chapters": "1",
+    "titleRomaji": "Nisekoi"
   },
   {
     "id": "10059a5c7d",
@@ -5254,7 +5255,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "152"
+    "chapters": "152",
+    "titleRomaji": "Nodame Cantabile"
   },
   {
     "id": "7080036f93",
@@ -5277,7 +5279,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "152"
+    "chapters": "152",
+    "titleRomaji": "Nodame Cantabile"
   },
   {
     "id": "1e5efde650",
@@ -5301,7 +5304,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "109"
+    "chapters": "109",
+    "titleRomaji": "Noragami"
   },
   {
     "title": "One Piece",
@@ -5328,7 +5332,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": ""
+    "titleRomaji": "ONE PIECE"
   },
   {
     "id": "d5540335ad",
@@ -5350,7 +5354,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "One Punch Man"
   },
   {
     "id": "0343789d82",
@@ -5372,7 +5377,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "69"
+    "chapters": "69",
+    "titleRomaji": "Sachi-iro no One Room"
   },
   {
     "id": "30add27e8e",
@@ -5392,7 +5398,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Onna no Sono no Hoshi"
   },
   {
     "id": "814c290d3e",
@@ -5414,7 +5421,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "79"
+    "chapters": "79",
+    "titleRomaji": "Oooku"
   },
   {
     "id": "909cea0c97",
@@ -5434,7 +5442,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "16"
+    "chapters": "16",
+    "titleRomaji": "ORANGE"
   },
   {
     "id": "740198fc66",
@@ -5457,7 +5466,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "171"
+    "chapters": "171",
+    "titleRomaji": "[Oshi no Ko]"
   },
   {
     "id": "d28eeb60a3",
@@ -5478,7 +5488,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "8"
+    "chapters": "8",
+    "titleRomaji": "Bokura no Shokutaku"
   },
   {
     "id": "b7d17ac2db",
@@ -5500,7 +5511,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "23"
+    "chapters": "23",
+    "titleRomaji": "Shimanami Tasogare"
   },
   {
     "id": "65a661470a",
@@ -5523,7 +5535,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "97"
+    "chapters": "97",
+    "titleRomaji": "Ouran Koukou Host Club"
   },
   {
     "id": "68b0398235",
@@ -5544,7 +5557,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "48"
+    "chapters": "48",
+    "titleRomaji": "Paradise Kiss"
   },
   {
     "id": "f92c23997f",
@@ -5568,7 +5582,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "64"
+    "chapters": "64",
+    "titleRomaji": "Kiseijuu"
   },
   {
     "id": "3444b38c48",
@@ -5589,7 +5604,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "29"
+    "chapters": "29",
+    "titleRomaji": "Shinsengumi Imon PEACE MAKER"
   },
   {
     "id": "14e114b6ac",
@@ -5609,7 +5625,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "PEACE MAKER Kurogane"
   },
   {
     "id": "8cd3d764c9",
@@ -5630,7 +5647,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "72"
+    "chapters": "72",
+    "titleRomaji": "Peach Girl"
   },
   {
     "id": "8a0e14002e",
@@ -5651,7 +5669,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "52"
+    "chapters": "52",
+    "titleRomaji": "Peach Girl NEXT"
   },
   {
     "id": "2930de385a",
