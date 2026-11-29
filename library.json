@@ -10116,5 +10116,33 @@
     "disability": [],
     "id": "mx15a8sftegzn",
     "dateAdded": "2026-11-29"
+  },
+  {
+    "title": "Cardcaptor Sakura",
+    "author": "CLAMP",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30106-GgFOXeyB70xj.png",
+    "synopsis": "Fourth grader Sakura Kinomoto finds a strange book in her father's library -- a book made by the wizard Clow to store dangerous spirits sealed within a set of magical cards. But when Sakura opens it up, there is nothing left inside but Kero-chan, the book's cute little guardian beast... who informs Sakura that since the Clow cards seem to have escaped while he was asleep, it's now her job to ca…",
+    "volumes": "12",
+    "chapters": "50",
+    "demographic": "shoujo",
+    "pubStatus": "finished",
+    "readingStatus": "not-read",
+    "rating": 4,
+    "genres": [
+      "adventure",
+      "comedy",
+      "fantasy",
+      "mahou shoujo",
+      "romance"
+    ],
+    "tags": [],
+    "themes": [],
+    "notes": "",
+    "lgbtq": [
+      "queer"
+    ],
+    "disability": [],
+    "id": "mx1cbg952skvm",
+    "dateAdded": "2026-11-29"
   }
 ]
