@@ -10,23 +10,22 @@
     "genres": [
       "drama",
       "romance",
-      "slice of life",
-      "bl"
+      "slice of life"
+    ],
+    "themes": [
+      "dance"
+    ],
+    "storage": [
+      "laptop",
+      "hd"
     ],
     "lgbtq": [
       "gay"
     ],
     "id": "c618b14c4c",
     "dateAdded": "2026-11-27",
-    "titleRomaji": "10DANCE",
-    "themes": [
-      "dance"
-    ],
     "readStart": "2026",
-    "storage": [
-      "hd",
-      "laptop"
-    ]
+    "titleRomaji": "10DANCE"
   },
   {
     "title": "March Comes in Like a Lion",
