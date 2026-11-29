@@ -4249,12 +4249,14 @@
     "readingStatus": "read",
     "rating": 4,
     "genres": [
-      "hentai",
       "drama",
       "psychological",
       "romance",
       "sci-fi",
       "supernatural"
+    ],
+    "disability": [
+      "mental health"
     ],
     "id": "909cea0c97",
     "dateAdded": "2026-11-27",
