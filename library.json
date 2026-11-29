@@ -6380,21 +6380,33 @@
     "titleRomaji": "Sekine-kun no Koi"
   },
   {
-    "id": "30af14a41c",
-    "title": "Sensual Phrase - Kaikan Phrase",
-    "author": "",
-    "cover": "",
-    "synopsis": "",
-    "volumes": "",
-    "demographic": "",
-    "genres": [],
+    "title": "Sensual Phrase",
+    "author": "Mayu Shinjou",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30678-y1Hdq51Sy8W2.jpg",
+    "synopsis": "As a budding poet and lyricist, Aine is on her way to an audition one fateful afternoon. Absentmindedly stepping into the street, she barely avoids getting struck by an oncoming vehicle. Not only is the cute teenager lucky to be alive, but her brush with death turns out to be a date with destiny. The driver of the car just happens to be Sakuya, the charismatic and fabulously handsome lead singe…",
+    "volumes": "18",
+    "chapters": "83",
+    "demographic": "shoujo",
+    "pubStatus": "finished",
     "readingStatus": "not-read",
     "rating": 0,
+    "genres": [
+      "drama",
+      "ecchi",
+      "music",
+      "romance"
+    ],
     "tags": [],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "30af14a41c",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "",
+    "reread": false
   },
   {
     "title": "Seraph of the End: Vampire Reign",
