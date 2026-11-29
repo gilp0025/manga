@@ -1057,7 +1057,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "14",
-    "titleRomaji": "Blade Girl: Kata Ashi no Runner"
+    "titleRomaji": "Blade Girl: Kata Ashi no Runner",
+    "disability": [
+      "amputee"
+    ]
   },
   {
     "id": "77f04c00d2",
