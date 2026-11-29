@@ -2316,10 +2316,9 @@
     "readingStatus": "read",
     "rating": 4,
     "genres": [
-      "action",
-      "hentai",
       "horror",
-      "supernatural"
+      "supernatural",
+      "action"
     ],
     "id": "ddb5f69628",
     "dateAdded": "2026-11-27",
