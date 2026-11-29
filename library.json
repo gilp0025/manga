@@ -767,7 +767,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "410"
+    "chapters": "410",
+    "titleRomaji": "Arakawa Under the Bridge"
   },
   {
     "id": "a1a013e22a",
@@ -792,7 +793,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "67"
+    "chapters": "67",
+    "titleRomaji": "ARIA"
   },
   {
     "title": "Ascendance of a Bookworm ~I'll do anything to become a librarian!~ Part 1 If there aren't any books, I'll just have make some!",
@@ -818,7 +820,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": "",
+    "titleRomaji": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen Dai 1-bu - Hon ga Nai nara Tsukureba Ii!",
     "reread": false
   },
   {
@@ -839,7 +841,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "4"
+    "chapters": "4",
+    "titleRomaji": "Atashi no Bambi"
   },
   {
     "id": "a9c63312e8",
@@ -861,7 +864,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "21"
+    "chapters": "21",
+    "titleRomaji": "Bambi to Dhole"
   },
   {
     "id": "4df5dc8e8b",
@@ -885,7 +889,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "110"
+    "chapters": "110",
+    "titleRomaji": "BANANA FISH"
   },
   {
     "id": "ecfd5b0f0e",
@@ -906,7 +911,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "8"
+    "chapters": "8",
+    "titleRomaji": "Hari to Orange"
   },
   {
     "id": "4638b1bb77",
@@ -930,7 +936,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "107"
+    "chapters": "107",
+    "titleRomaji": "BASARA"
   },
   {
     "id": "41c71f8fbc",
@@ -954,7 +961,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Berserk"
   },
   {
     "id": "7b97a223c4",
