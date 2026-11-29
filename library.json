@@ -6903,7 +6903,9 @@
     ],
     "readingStatus": "read",
     "rating": 4,
-    "tags": [],
+    "tags": [
+      "hd"
+    ],
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
