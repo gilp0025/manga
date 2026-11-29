@@ -6850,21 +6850,32 @@
     "titleRomaji": "Ookami to Koushinryou"
   },
   {
-    "id": "e1390b6def",
-    "title": "Spiral - The Bonds of Reasoning - Suiri no Kizuna",
-    "author": "",
-    "cover": "",
-    "synopsis": "",
-    "volumes": "",
-    "demographic": "",
-    "genres": [],
+    "title": "Spiral: Bonds of Reasoning",
+    "author": "Kyou Shirodaira, Eita Mizuno",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30534-ZnHTvOEusX8d.png",
+    "synopsis": "\"I'M GOING TO UNCOVER THE MYSTERY OF THE 'BLADE CHILDREN.'\"\n\n\n\nWorld-class detective Kiyotaka Narumi's last words prior to his sudden disappearance continue to haunt his younger brother, Ayumu. The cheeky 10th-grader becomes further embroiled in the mystery when he is mistaken for the prime suspect in a murder at his school. Led by Ayumu's sister-in-law, Kiyotaka's wife and fellow detective, Ma…",
+    "volumes": "15",
+    "chapters": "77",
+    "demographic": "shounen",
+    "pubStatus": "finished",
     "readingStatus": "not-read",
     "rating": 0,
+    "genres": [
+      "drama",
+      "mystery",
+      "thriller"
+    ],
     "tags": [],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "e1390b6def",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "",
+    "reread": false
   },
   {
     "title": "Machi de Uwasa no Tengu no Ko",
