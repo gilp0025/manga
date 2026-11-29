@@ -187,22 +187,22 @@
     "titleRomaji": "Neko to Kiss"
   },
   {
-    "id": "981d914ef4",
     "title": "A Sign of Affection",
     "author": "Suu Morishita",
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx111189-tvPJRVj5nGic.png",
     "demographic": "shoujo",
+    "pubStatus": "ongoing",
+    "readingStatus": "not-read",
     "genres": [
       "romance",
       "slice of life"
     ],
-    "readingStatus": "not-read",
-    "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing",
-    "titleRomaji": "Yubisaki to Renren",
     "storage": [
       "laptop"
-    ]
+    ],
+    "id": "981d914ef4",
+    "dateAdded": "2026-11-27",
+    "titleRomaji": "Yubisaki to Renren"
   },
   {
     "title": "A Silent Voice",
