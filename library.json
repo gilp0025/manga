@@ -3363,28 +3363,33 @@
     "titleRomaji": "Arasa Dakedo, Hatsukoi desu."
   },
   {
-    "id": "a4fcc4fe25",
-    "title": "Imawa no Kuni no Alice Retry",
+    "title": "Alice in Borderland Retry",
     "author": "Haro Aso",
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b125177-riMFjBI7LNn9.jpg",
     "synopsis": "Ryouhei Arisu, now a grown adult and married to Yuzuha, who is expected to give birth to their first child any day now, suddenly finds himself back in the Borderlands, the land between Life and Death, after getting into an accident. Will he be able to make it out of the Borderlands once more...?",
     "volumes": "2",
+    "chapters": "13",
     "demographic": "shounen",
+    "pubStatus": "finished",
+    "readingStatus": "not-read",
+    "rating": 0,
     "genres": [
       "action",
       "drama",
       "psychological",
       "supernatural"
     ],
-    "readingStatus": "not-read",
-    "rating": 0,
     "tags": [],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "a4fcc4fe25",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "13",
-    "titleRomaji": "Imawa no Kuni no Alice RETRY"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "Imawa no Kuni no Alice RETRY",
+    "reread": false
   },
   {
     "id": "fe8c352078",
