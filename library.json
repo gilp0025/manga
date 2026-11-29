@@ -2599,25 +2599,33 @@
     "titleRomaji": "Furare Girl"
   },
   {
-    "id": "40dab3a50b",
     "title": "Futago",
-    "author": "Shomu",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx136816-4rOd1eFPuCvK.png",
-    "synopsis": "1-4. Risouteki Kazoku no Hate (理想的家族の果て)\n\n5. Futago (双子)",
-    "volumes": "1",
-    "demographic": "",
-    "genres": [
-      "hentai"
-    ],
+    "author": "Rikako Iketani",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx46732-o9uliGbS4Za0.png",
+    "synopsis": "Yukari was enjoying her single life when her elder twin sister, Ayaka, suddenly pays her a visit to ask her for some strange advice, and brings along a guy she met in Hong Kong with her! This is a story about a set of mismatched twins.\n\n\nNote: Includes 2 extra chapters.",
+    "volumes": "5",
+    "chapters": "27",
+    "demographic": "josei",
+    "pubStatus": "finished",
     "readingStatus": "not-read",
     "rating": 0,
+    "genres": [
+      "hentai",
+      "drama",
+      "romance",
+      "slice of life"
+    ],
     "tags": [],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "40dab3a50b",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "5",
-    "titleRomaji": "Netorareta Hitozuma"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "Netorareta Hitozuma",
+    "reread": false
   },
   {
     "id": "a68cff1ced",
