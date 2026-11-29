@@ -5434,25 +5434,35 @@
     "titleRomaji": "Oooku"
   },
   {
-    "id": "909cea0c97",
-    "title": "Orange",
-    "author": "Hanainu",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx174080-PkPMwRHoj6pv.jpg",
-    "synopsis": "",
-    "volumes": "",
-    "demographic": "",
-    "genres": [
-      "hentai"
-    ],
+    "title": "orange",
+    "author": "Ichigo Takano",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx65573-PwRU3hisff0g.jpg",
+    "synopsis": "Everyone has regrets in life. So who wouldn’t take the chance to change the past if given the opportunity? When sixteen-year-old Takamiya Naho receives a mysterious letter, claiming to be from her twenty-seven-year-old self, her life is suddenly thrown into flux. The letter tells her that a new transfer student by the name of Naruse Kakeru will be joining her class, and to keep her eye on him. …",
+    "volumes": "7",
+    "chapters": "39",
+    "demographic": "shoujo",
+    "pubStatus": "finished",
     "readingStatus": "not-read",
     "rating": 0,
+    "genres": [
+      "hentai",
+      "drama",
+      "psychological",
+      "romance",
+      "sci-fi",
+      "supernatural"
+    ],
     "tags": [],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "909cea0c97",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "16",
-    "titleRomaji": "ORANGE"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "ORANGE",
+    "reread": false
   },
   {
     "id": "740198fc66",
