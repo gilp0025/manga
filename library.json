@@ -3266,7 +3266,9 @@
     ],
     "readingStatus": "read",
     "rating": 1,
-    "tags": [],
+    "tags": [
+      "lesbian"
+    ],
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
