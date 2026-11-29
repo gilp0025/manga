@@ -5400,11 +5400,12 @@
     "readingStatus": "read",
     "rating": 5,
     "genres": [
-      "hentai",
-      "comedy",
       "drama",
       "romance",
       "slice of life"
+    ],
+    "disability": [
+      "mental health"
     ],
     "id": "fd5a125060",
     "dateAdded": "2026-11-27",
