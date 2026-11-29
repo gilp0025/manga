@@ -3261,7 +3261,7 @@
       "romance",
       "slice of life"
     ],
-    "readingStatus": "not-read",
+    "readingStatus": "read",
     "rating": 1,
     "tags": [],
     "notes": "",
@@ -3285,8 +3285,8 @@
       "romance",
       "supernatural"
     ],
-    "readingStatus": "not-read",
-    "rating": 0,
+    "readingStatus": "read",
+    "rating": 4,
     "tags": [],
     "notes": "",
     "noteDate": null,
