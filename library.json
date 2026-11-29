@@ -501,28 +501,33 @@
     "titleRomaji": "Akebi-chan no Sailor Fuku"
   },
   {
-    "id": "43e203a6fe",
     "title": "Alice 19th",
     "author": "Yuu Watase, Bakayaro!, Vincent Leone",
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30077-7KNGMZjUUNmB.png",
     "synopsis": "Alice Seno is a seemingly shy and meek girl who always seems to be outshined by her older sister Mayura. One day, Alice has an encounter with a mysterious and magical rabbit girl, and her life is turned upside down. Alice discovers that certain words have power, and that she has the potential to be master of a set of sublimely powerful words called the Lotis Words. But power always comes with a…",
     "volumes": "7",
+    "chapters": "40",
     "demographic": "shoujo",
+    "pubStatus": "finished",
+    "readingStatus": "not-read",
+    "rating": 0,
     "genres": [
       "comedy",
       "drama",
       "fantasy",
       "romance"
     ],
-    "readingStatus": "not-read",
-    "rating": 0,
     "tags": [],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "43e203a6fe",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "40",
-    "titleRomaji": "Alice 19th"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "Alice 19th",
+    "reread": false
   },
   {
     "title": "Alice in Borderland",
