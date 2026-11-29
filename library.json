@@ -6161,7 +6161,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "8"
+    "chapters": "8",
+    "titleRomaji": "Rurouni Kenshin Uramaku: Honoo wo Suberu"
   },
   {
     "id": "c019d2b026",
@@ -6181,7 +6182,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "10"
+    "chapters": "10",
+    "titleRomaji": "Rurouni Kenshin: Tokuhitsu-ban"
   },
   {
     "id": "56961188a5",
@@ -6202,7 +6204,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "16"
+    "chapters": "16",
+    "titleRomaji": "Saihate ni Madou"
   },
   {
     "id": "0ded3b1813",
@@ -6223,7 +6226,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "284"
+    "chapters": "284",
+    "titleRomaji": "SAKAMOTO DAYS"
   },
   {
     "id": "3abd8630e3",
@@ -6245,7 +6249,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "9"
+    "chapters": "9",
+    "titleRomaji": "Sakura Gari"
   },
   {
     "title": "Satou-kun ga Shinde kara",
@@ -6271,7 +6276,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": ""
+    "titleRomaji": "Satou-kun ga Shinde kara"
   },
   {
     "id": "07669ef0bf",
@@ -6295,7 +6300,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "16"
+    "chapters": "16",
+    "titleRomaji": "Watashi no Tadashii Onii-chan"
   },
   {
     "id": "4900c46b62",
@@ -6315,7 +6321,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "20"
+    "chapters": "20",
+    "titleRomaji": "Seishun no Hekireki"
   },
   {
     "id": "99aed52400",
@@ -6338,7 +6345,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "33"
+    "chapters": "33",
+    "titleRomaji": "Sekine-kun no Koi"
   },
   {
     "id": "30af14a41c",
@@ -6382,7 +6390,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": ""
+    "titleRomaji": "Owari no Seraph"
   },
   {
     "id": "adda25a71b",
@@ -6406,7 +6414,8 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "288",
-    "reread": true
+    "reread": true,
+    "titleRomaji": "Shaman King"
   },
   {
     "id": "5a45105efe",
@@ -6428,7 +6437,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "13"
+    "chapters": "13",
+    "titleRomaji": "Kanojo ga Sukina Mono wa Homo de Atte Boku dewa Nai"
   },
   {
     "id": "b995997c90",
@@ -6450,7 +6460,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "203"
+    "chapters": "203",
+    "titleRomaji": "Kawaii dake ja Nai Shikimori-san"
   },
   {
     "id": "cf0d1e5390",
@@ -6471,7 +6482,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "293"
+    "chapters": "293",
+    "titleRomaji": "SHY"
   },
   {
     "id": "58527ae581",
@@ -6493,7 +6505,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "131"
+    "chapters": "131",
+    "titleRomaji": "Gin no Saji"
   },
   {
     "id": "06f5199ffa",
@@ -6514,7 +6527,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "288"
+    "chapters": "288",
+    "titleRomaji": "SKET DANCE"
   },
   {
     "id": "e0d3b48abe",
@@ -6535,7 +6549,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Skip to Loafer"
   },
   {
     "id": "6cef30e366",
@@ -6557,7 +6572,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "276"
+    "chapters": "276",
+    "titleRomaji": "SLAM DUNK"
   },
   {
     "id": "fbb4f52e04",
@@ -6578,7 +6594,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "18"
+    "chapters": "18",
+    "titleRomaji": "Kono Setsugen de Kimi ga Zutto Waratteirareru You ni"
   },
   {
     "id": "80665b7964",
