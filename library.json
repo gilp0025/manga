@@ -1510,8 +1510,8 @@
     "chapters": "88",
     "demographic": "shoujo",
     "pubStatus": "finished",
-    "readingStatus": "read",
-    "rating": 3,
+    "readingStatus": "not-read",
+    "rating": 0,
     "genres": [
       "adventure",
       "comedy",
