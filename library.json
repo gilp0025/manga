@@ -4560,8 +4560,8 @@
       "comedy",
       "romance"
     ],
-    "readingStatus": "not-read",
-    "rating": 0,
+    "readingStatus": "reading",
+    "rating": 5,
     "tags": [],
     "notes": "",
     "noteDate": null,
