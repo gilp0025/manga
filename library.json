@@ -986,7 +986,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "84"
+    "chapters": "84",
+    "titleRomaji": "BLACK BIRD"
   },
   {
     "title": "Black Butler",
@@ -1012,7 +1013,8 @@
     "lgbtq": [],
     "disability": [],
     "id": "9a3b5777ff",
-    "dateAdded": "2026-11-27"
+    "dateAdded": "2026-11-27",
+    "titleRomaji": "Kuroshitsuji"
   },
   {
     "id": "14237b9abf",
@@ -1033,7 +1035,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "1"
+    "chapters": "1",
+    "titleRomaji": "Black Clover"
   },
   {
     "id": "8663a51cf9",
@@ -1053,7 +1056,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "14"
+    "chapters": "14",
+    "titleRomaji": "Blade Girl: Kata Ashi no Runner"
   },
   {
     "id": "77f04c00d2",
@@ -1074,7 +1078,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "34"
+    "chapters": "34",
+    "titleRomaji": "Kakukaku Shikajika"
   },
   {
     "title": "Blood on the Tracks",
@@ -1101,7 +1106,8 @@
       "mental health"
     ],
     "id": "2ad3b7b140",
-    "dateAdded": "2026-11-27"
+    "dateAdded": "2026-11-27",
+    "titleRomaji": "Chi no Wadachi"
   },
   {
     "id": "096324e7ed",
@@ -1123,7 +1129,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "53"
+    "chapters": "53",
+    "titleRomaji": "Yagate Kimi ni Naru"
   },
   {
     "title": "Blue Exorcist",
@@ -1150,7 +1157,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": ""
+    "titleRomaji": "Ao no Exorcist"
   },
   {
     "title": "Blue Flag",
@@ -1178,7 +1185,8 @@
     "dateAdded": "2026-11-27",
     "themes": [
       "school life"
-    ]
+    ],
+    "titleRomaji": "Ao no Flag"
   },
   {
     "id": "441f0bad53",
@@ -1202,7 +1210,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "80"
+    "chapters": "80",
+    "titleRomaji": "BLUE GIANT"
   },
   {
     "id": "57ddce9ddf",
@@ -1225,7 +1234,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Blue Lock"
   },
   {
     "title": "Blue Period",
@@ -1250,7 +1260,8 @@
     "lgbtq": [],
     "disability": [],
     "id": "bed27e6082",
-    "dateAdded": "2026-11-27"
+    "dateAdded": "2026-11-27",
+    "titleRomaji": "Nigai Kajitsu"
   },
   {
     "id": "4d916f0831",
@@ -1272,7 +1283,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "1"
+    "chapters": "1",
+    "titleRomaji": "Kishuku Gakkou no Juliet"
   },
   {
     "id": "590a605ca0",
@@ -1295,7 +1307,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "14"
+    "chapters": "14",
+    "titleRomaji": "Bocchi na Bokura no Renai Jijou"
   },
   {
     "id": "f8a8497bb1",
@@ -1316,7 +1329,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "67"
+    "chapters": "67",
+    "titleRomaji": "Boku no Hatsukoi wo Kimi ni Sasagu"
   },
   {
     "title": "The Dangers in My Heart",
@@ -1342,7 +1356,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": ""
+    "titleRomaji": "Boku no Kokoro no Yabai Yatsu"
   },
   {
     "id": "cd5133945b",
@@ -1364,7 +1378,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Bokura no Kiseki"
   },
   {
     "id": "f68762ec59",
@@ -1386,7 +1401,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "38"
+    "chapters": "38",
+    "titleRomaji": "Gokukon: Chou Dekiai Yakuza to Keiyaku Kekkon!?"
   },
   {
     "id": "fc63ac7f9c",
@@ -1408,7 +1424,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "38"
+    "chapters": "38",
+    "titleRomaji": "Boys Run The Riot"
   },
   {
     "id": "3dcfa94d0c",
@@ -1430,7 +1447,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Bungou Stray Dogs"
   },
   {
     "id": "8e992ed832",
