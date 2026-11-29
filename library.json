@@ -7332,8 +7332,8 @@
       "drama",
       "supernatural"
     ],
-    "readingStatus": "read",
-    "rating": 4,
+    "readingStatus": "not-read",
+    "rating": 0,
     "tags": [],
     "notes": "",
     "noteDate": null,
@@ -7355,8 +7355,8 @@
       "fantasy",
       "mystery"
     ],
-    "readingStatus": "read",
-    "rating": 4,
+    "readingStatus": "not-read",
+    "rating": 0,
     "tags": [],
     "notes": "",
     "noteDate": null,
@@ -7505,7 +7505,7 @@
       "romance"
     ],
     "readingStatus": "not-read",
-    "rating": 0,
+    "rating": 2,
     "tags": [],
     "notes": "",
     "noteDate": null,
