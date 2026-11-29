@@ -3293,7 +3293,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "18",
-    "titleRomaji": "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de."
+    "titleRomaji": "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de.",
+    "disability": [
+      "mental health"
+    ]
   },
   {
     "id": "be4c71180d",
