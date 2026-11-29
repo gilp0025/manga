@@ -2931,27 +2931,33 @@
     "titleRomaji": "Hello, Melancholic!"
   },
   {
-    "id": "ddb5f69628",
-    "title": "Hellsing",
+    "title": "HELLSING",
     "author": "Kouta Hirano",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx39760-ttrfuONSRq54.png",
-    "synopsis": "The original hentai one-shot that later became the prototype for Hellsing.",
-    "volumes": "",
-    "demographic": "",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30267-w3NHbBONJ4bN.jpg",
+    "synopsis": "Hellsing, a secret organization of the British government, have long been battling supernatural threats to keep the people safe from creatures of the night. The current leader, Integra Wingates Hellsing controls her own personal army to eliminate the undead beings, but even her highly trained soldiers pale in comparison to her most trusted vampire exterminator, a man by the name of Alucard, who…",
+    "volumes": "10",
+    "chapters": "92",
+    "demographic": "seinen",
+    "pubStatus": "finished",
+    "readingStatus": "not-read",
+    "rating": 0,
     "genres": [
       "action",
       "hentai",
-      "horror"
+      "horror",
+      "supernatural"
     ],
-    "readingStatus": "not-read",
-    "rating": 0,
     "tags": [],
+    "themes": [],
     "notes": "",
-    "noteDate": null,
+    "lgbtq": [],
+    "disability": [],
+    "id": "ddb5f69628",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "1",
-    "titleRomaji": "HELLSING"
+    "readStart": "",
+    "readFinish": "",
+    "titleRomaji": "HELLSING",
+    "reread": false
   },
   {
     "id": "67ea025e44",
