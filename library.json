@@ -8045,7 +8045,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "40"
+    "chapters": "40",
+    "titleRomaji": "NHK ni Youkoso!"
   },
   {
     "id": "2f57088276",
@@ -8067,7 +8068,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "234"
+    "chapters": "234",
+    "titleRomaji": "Wild Life"
   },
   {
     "id": "96cfb74d89",
@@ -8088,7 +8090,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Tongari Boushi no Atelier"
   },
   {
     "title": "Wolf Girl and Black Prince",
@@ -8097,7 +8100,7 @@
     "synopsis": "Fed up with her friends’ constant bragging about their boyfriends, high school student Erika Shinohara decides to make up one of her own. When her lie starts unraveling at the seams, her charming schoolmate Kyoya Sata agrees to be her pretend boyfriend, seemingly saving her reputation. She won’t get off that easy, however, as she soon discovers her white knight is actually a blackhearted prince…",
     "volumes": "16",
     "chapters": "69",
-    "demographic": "",
+    "demographic": "shoujo",
     "pubStatus": "finished",
     "readingStatus": "not-read",
     "rating": 0,
@@ -8114,7 +8117,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": ""
+    "titleRomaji": "Ookami Shoujo to Kuro Ouji"
   },
   {
     "id": "9fe66a6507",
@@ -8134,7 +8137,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "World Trigger"
   },
   {
     "id": "d25da43845",
@@ -8156,7 +8160,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "115"
+    "chapters": "115",
+    "titleRomaji": "Wotaku ni Koi wa Muzukashii"
   },
   {
     "id": "50c17da8cd",
@@ -8178,7 +8183,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "242"
+    "chapters": "242",
+    "titleRomaji": "Yakitate!! Japan"
   },
   {
     "id": "cba2e7abb6",
@@ -8199,7 +8205,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "11"
+    "chapters": "11",
+    "titleRomaji": "Yakuza Girl"
   },
   {
     "id": "1c6e1578b8",
@@ -8221,7 +8228,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "48"
+    "chapters": "48",
+    "titleRomaji": "Koi to Dangan"
   },
   {
     "id": "7f8928c326",
@@ -8241,7 +8249,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Yarichin☆Bitch-bu"
   },
   {
     "id": "ba4b800317",
@@ -8261,7 +8270,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "4"
+    "chapters": "4",
+    "titleRomaji": "Yasha"
   },
   {
     "id": "371a370907",
@@ -8283,7 +8293,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Yawao to Katako"
   },
   {
     "id": "7c1f14ec74",
@@ -8306,7 +8317,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "8"
+    "chapters": "8",
+    "titleRomaji": "Akatsuki no Yona: Tsuki no Shita de"
   },
   {
     "id": "fa78217519",
@@ -8329,7 +8341,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "8"
+    "chapters": "8",
+    "titleRomaji": "Akatsuki no Yona: Tsuki no Shita de"
   },
   {
     "id": "67c41f108a",
@@ -8349,7 +8362,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "40"
+    "chapters": "40",
+    "titleRomaji": "Mairimashita, Senpai"
   },
   {
     "id": "4a2c9c20b4",
@@ -8372,7 +8386,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "44"
+    "chapters": "44",
+    "titleRomaji": "Shigatsu wa Kimi no Uso"
   },
   {
     "id": "614cffa523",
@@ -8394,7 +8409,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "9"
+    "chapters": "9",
+    "titleRomaji": "Kimi no Na wa."
   },
   {
     "id": "fcef2876c5",
@@ -8418,7 +8434,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "176"
+    "chapters": "176",
+    "titleRomaji": "Yuu☆Yuu☆Hakusho"
   },
   {
     "id": "50a103f4cd",
@@ -8439,7 +8456,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Zom 100: Zombie ni Naru Made ni Shitai 100 no Koto"
   },
   {
     "title": "The Fragrant Flower Blooms With Dignity",
@@ -8462,7 +8480,8 @@
     "lgbtq": [],
     "disability": [],
     "id": "mwzigdfcdj8zq",
-    "dateAdded": "2026-11-27"
+    "dateAdded": "2026-11-27",
+    "titleRomaji": "Kaoru Hana wa Rin to Saku"
   },
   {
     "title": "Ascendance of a Bookworm ~I'll do anything to become a librarian!~ Part 2 I'll even join the temple to read books!",
