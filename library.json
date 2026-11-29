@@ -6616,7 +6616,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Akagami no Shirayuki-hime"
   },
   {
     "id": "6e420ac8be",
@@ -6637,7 +6638,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Akagami no Shirayuki-hime"
   },
   {
     "id": "1470937c89",
@@ -6659,7 +6661,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "30"
+    "chapters": "30",
+    "titleRomaji": "Solanin"
   },
   {
     "id": "630fc9f60e",
@@ -6681,7 +6684,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "201"
+    "chapters": "201",
+    "titleRomaji": "Na Honjaman Level Up"
   },
   {
     "id": "ffff13142c",
@@ -6704,7 +6708,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "77"
+    "chapters": "77",
+    "titleRomaji": "Watashitachi wa Douka Shiteiru"
   },
   {
     "id": "d105b6d2d4",
@@ -6728,7 +6733,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "117"
+    "chapters": "117",
+    "titleRomaji": "Soul Eater"
   },
   {
     "id": "82419bcd92",
@@ -6751,7 +6757,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "41"
+    "chapters": "41",
+    "titleRomaji": "Soul Eater Not!"
   },
   {
     "id": "b4f4de173d",
@@ -6772,7 +6779,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Sousou no Frieren"
   },
   {
     "id": "91590bdf3e",
@@ -6795,7 +6803,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Ookami to Koushinryou"
   },
   {
     "id": "e1390b6def",
@@ -6838,7 +6847,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": ""
+    "titleRomaji": "Machi de Uwasa no Tengu no Ko"
   },
   {
     "id": "60fbccba7d",
@@ -6860,7 +6869,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "SPY×FAMILY"
   },
   {
     "id": "2fcb287129",
@@ -6881,7 +6891,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "120"
+    "chapters": "120",
+    "titleRomaji": "Suki na Ko ga Megane wo Wasureta"
   },
   {
     "id": "ce5700d6c2",
@@ -6902,7 +6913,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "15"
+    "chapters": "15",
+    "titleRomaji": "Summer Ghost"
   },
   {
     "id": "fd5a125060",
@@ -6922,7 +6934,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "4"
+    "chapters": "4",
+    "titleRomaji": "Aragoto"
   },
   {
     "title": "Sunny",
@@ -6950,7 +6963,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": "",
+    "titleRomaji": "sunny",
     "reread": false
   },
   {
@@ -6973,7 +6986,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "9"
+    "chapters": "9",
+    "titleRomaji": "Sweet Poolside"
   },
   {
     "id": "b8f9343f19",
@@ -6994,7 +7008,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "124"
+    "chapters": "124",
+    "titleRomaji": "Takane to Hana"
   },
   {
     "title": "Talentless Nana",
@@ -7023,7 +7038,7 @@
     "dateAdded": "2026-11-27",
     "readStart": "",
     "readFinish": "",
-    "titleRomaji": ""
+    "titleRomaji": "Munou na Nana"
   },
   {
     "id": "d3db70dd7d",
@@ -7045,7 +7060,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "190"
+    "chapters": "190",
+    "titleRomaji": "Karakai Jouzu no Takagi-san"
   },
   {
     "id": "a276dc767e",
