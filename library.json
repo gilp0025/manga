@@ -1730,19 +1730,17 @@
     "readingStatus": "read",
     "genres": [
       "drama",
-      "romance",
-      "yuri",
-      "gl"
+      "romance"
+    ],
+    "storage": [
+      "hd"
     ],
     "lgbtq": [
       "lesbian"
     ],
     "id": "db29df47b4",
     "dateAdded": "2026-11-27",
-    "titleRomaji": "Kaketa Tsuki to Doughnuts",
-    "storage": [
-      "hd"
-    ]
+    "titleRomaji": "Kaketa Tsuki to Doughnuts"
   },
   {
     "id": "562e604a3c",
