@@ -493,9 +493,60 @@ body {
   display: none;
 }
 
+/* Representation chips — two columns side by side */
+.rep-chips-row {
+  display: flex;
+  gap: 0.75rem;
+}
+.rep-chips-col {
+  flex: 1;
+}
+.rep-col-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
 /* Storage checkboxes — no toggle header, show flat */
 #storageOptions {
   padding-left: 0;
+}
+
+/* Detail modal storage editor */
+.detail-storage-editor {
+  font-size: 0.85rem;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.15rem;
+}
+.detail-storage-opts {
+  display: flex;
+  gap: 0.3rem;
+}
+.det-storage-label {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  cursor: pointer;
+  padding: 0.1rem 0.35rem;
+  border-radius: 3px;
+  border: 1px solid var(--border-light);
+  transition: all 0.1s;
+}
+.det-storage-label:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent-light);
+  color: var(--accent);
+}
+.det-storage-label input[type="checkbox"] {
+  display: none;
 }
 
 /* Empty State */

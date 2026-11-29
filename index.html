@@ -186,32 +186,20 @@
 
       <div class="form-group">
         <label class="form-label">Representation</label>
-        <div class="rep-section">
-          <div class="rep-header">
-            <label><input type="checkbox" id="repLgbtqToggle" onchange="toggleRepSection('lgbtq')"> LGBTQ+</label>
+        <div class="rep-chips-row">
+          <div class="rep-chips-col">
+            <label class="rep-col-label">LGBTQ+</label>
+            <div class="tags-input-wrap" id="repLgbtqWrap" onclick="document.getElementById('repLgbtqInput').focus()">
+              <input type="text" class="tags-input" id="repLgbtqInput" placeholder="e.g. gay, lesbian, bi…" onkeydown="handleRepKey(event,'lgbtq')" oninput="showRepSuggestions('lgbtq')" autocomplete="off">
+            </div>
+            <div class="tag-suggestions" id="repLgbtqSuggestions"></div>
           </div>
-          <div class="rep-options hidden" id="repLgbtqOptions">
-            <label><input type="checkbox" value="gay" class="rep-lgbtq-opt"> Gay</label>
-            <label><input type="checkbox" value="lesbian" class="rep-lgbtq-opt"> Lesbian</label>
-            <label><input type="checkbox" value="bi" class="rep-lgbtq-opt"> Bi</label>
-            <label><input type="checkbox" value="trans" class="rep-lgbtq-opt"> Trans</label>
-            <label><input type="checkbox" value="non-binary" class="rep-lgbtq-opt"> Non-binary</label>
-            <label><input type="checkbox" value="queer" class="rep-lgbtq-opt"> Queer</label>
-            <label><input type="checkbox" value="ace/aro" class="rep-lgbtq-opt"> Ace/Aro</label>
-            <label><input type="checkbox" value="intersex" class="rep-lgbtq-opt"> Intersex</label>
-          </div>
-        </div>
-        <div class="rep-section">
-          <div class="rep-header">
-            <label><input type="checkbox" id="repDisabilityToggle" onchange="toggleRepSection('disability')"> Disability</label>
-          </div>
-          <div class="rep-options hidden" id="repDisabilityOptions">
-            <label><input type="checkbox" value="physical" class="rep-disability-opt"> Physical</label>
-            <label><input type="checkbox" value="visual" class="rep-disability-opt"> Visual</label>
-            <label><input type="checkbox" value="hearing" class="rep-disability-opt"> Hearing</label>
-            <label><input type="checkbox" value="neurodivergent" class="rep-disability-opt"> Neurodivergent</label>
-            <label><input type="checkbox" value="chronic illness" class="rep-disability-opt"> Chronic illness</label>
-            <label><input type="checkbox" value="mental health" class="rep-disability-opt"> Mental health</label>
+          <div class="rep-chips-col">
+            <label class="rep-col-label">Disability</label>
+            <div class="tags-input-wrap" id="repDisabilityWrap" onclick="document.getElementById('repDisabilityInput').focus()">
+              <input type="text" class="tags-input" id="repDisabilityInput" placeholder="e.g. deaf, amputee…" onkeydown="handleRepKey(event,'disability')" oninput="showRepSuggestions('disability')" autocomplete="off">
+            </div>
+            <div class="tag-suggestions" id="repDisabilitySuggestions"></div>
           </div>
         </div>
       </div>

@@ -14,6 +14,8 @@ let editingId = null;
 let viewingId = null;
 let currentGenres = [];
 let currentThemes = [];
+let currentLgbtq = [];
+let currentDisability = [];
 let currentRating = 0;
 let saveTimeout = null;
 let tagManagerType = 'genres'; // 'genres' or 'themes'
@@ -332,7 +334,8 @@ function renderManga() {
 
   let filtered = manga.filter(m => {
     if (currentReadingFilter !== 'all' && m.readingStatus !== currentReadingFilter) return false;
-    if (currentDemographic && m.demographic !== currentDemographic) return false;
+    if (currentDemographic === 'unknown' && m.demographic) return false;
+    if (currentDemographic && currentDemographic !== 'unknown' && m.demographic !== currentDemographic) return false;
     if (currentGenre && !(m.genres || []).includes(currentGenre)) return false;
     if (currentStorageFilter && !(m.storage || []).includes(currentStorageFilter)) return false;
     if (currentThemeFilter && !(m.themes || []).includes(currentThemeFilter)) return false;
@@ -465,12 +468,16 @@ function renderSidebar() {
 
   // Demographic counts
   const demCounts = {};
-  manga.forEach(m => { if (m.demographic) demCounts[m.demographic] = (demCounts[m.demographic] || 0) + 1; });
+  let unknownDemCount = 0;
+  manga.forEach(m => {
+    if (m.demographic) demCounts[m.demographic] = (demCounts[m.demographic] || 0) + 1;
+    else unknownDemCount++;
+  });
   const demOrder = ['shounen', 'shoujo', 'seinen', 'josei'];
   const demLabels = { shounen: 'Shounen', shoujo: 'Shoujo', seinen: 'Seinen', josei: 'Josei' };
   const demKeys = demOrder.filter(k => demCounts[k]);
 
-  if (demKeys.length > 0) {
+  if (demKeys.length > 0 || unknownDemCount > 0) {
     const demCollapsed = sidebarCollapsed.demographic;
     html += '<div class="sidebar-section"><div class="sidebar-heading collapsible' + (demCollapsed ? ' collapsed' : '') + '" onclick="toggleSidebarCollapse(\'demographic\')"><span>Demographic</span><div style="display:flex;align-items:center;"><span class="collapse-chevron">›</span></div></div>';
     html += '<div class="sidebar-section-items' + (demCollapsed ? ' collapsed' : '') + '">';
@@ -478,6 +485,10 @@ function renderSidebar() {
       const active = currentDemographic === key ? ' active' : '';
       html += `<div class="sidebar-item${active}" onclick="toggleDemographic('${key}')"><span class="sidebar-item-name">${demLabels[key]}</span><span class="sidebar-item-count">${demCounts[key]}</span></div>`;
     });
+    if (unknownDemCount > 0) {
+      const active = currentDemographic === 'unknown' ? ' active' : '';
+      html += `<div class="sidebar-item${active}" onclick="toggleDemographic('unknown')"><span class="sidebar-item-name">Unknown</span><span class="sidebar-item-count">${unknownDemCount}</span></div>`;
+    }
     html += '</div></div>';
   }
 
@@ -682,46 +693,64 @@ function updateRatingDisplay() {
 }
 
 // ── Representation system ──
-function toggleRepSection(type) {
-  const opts = document.getElementById('rep' + capitalize(type) + 'Options');
-  const toggle = document.getElementById('rep' + capitalize(type) + 'Toggle');
-  if (toggle.checked) {
-    opts.classList.remove('hidden');
-  } else {
-    opts.classList.add('hidden');
-    // Uncheck all sub-options when parent is unchecked
-    opts.querySelectorAll('input[type="checkbox"]').forEach(cb => cb.checked = false);
-  }
+function getRepList(type) { return type === 'lgbtq' ? currentLgbtq : currentDisability; }
+
+function renderRepChips(type) {
+  const list = getRepList(type);
+  const wrap = document.getElementById('rep' + capitalize(type) + 'Wrap');
+  const input = document.getElementById('rep' + capitalize(type) + 'Input');
+  wrap.querySelectorAll('.tag-chip').forEach(el => el.remove());
+  list.forEach((val, i) => {
+    const chip = document.createElement('span');
+    chip.className = 'tag-chip';
+    chip.innerHTML = `${escHtml(val)} <span class="chip-x" onclick="getRepList('${type}').splice(${i},1);renderRepChips('${type}')">&times;</span>`;
+    wrap.insertBefore(chip, input);
+  });
+  input.placeholder = list.length ? '' : (type === 'lgbtq' ? 'e.g. gay, lesbian, bi…' : 'e.g. deaf, amputee…');
+}
+
+function handleRepKey(e, type) {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    const raw = e.target.value.trim().toLowerCase();
+    if (!raw) return;
+    const list = getRepList(type);
+    if (!list.some(v => v.toLowerCase() === raw)) { list.push(raw); renderRepChips(type); }
+    e.target.value = '';
+    hideRepSuggestions(type);
+  } else if (e.key === 'Backspace' && !e.target.value) {
+    const list = getRepList(type);
+    if (list.length) { list.pop(); renderRepChips(type); }
+  } else if (e.key === 'Escape') { hideRepSuggestions(type); }
+}
+
+function showRepSuggestions(type) {
+  const input = document.getElementById('rep' + capitalize(type) + 'Input');
+  const val = input.value.trim().toLowerCase();
+  const container = document.getElementById('rep' + capitalize(type) + 'Suggestions');
+  if (!val) { container.classList.remove('open'); return; }
+  const all = new Set();
+  manga.forEach(m => { (m[type] || []).forEach(v => all.add(v)); });
+  const list = getRepList(type);
+  const matches = [...all].filter(v => v.toLowerCase().includes(val) && !list.some(e => e.toLowerCase() === v.toLowerCase()));
+  if (!matches.length) { container.classList.remove('open'); return; }
+  container.innerHTML = matches.map(v =>
+    `<div class="suggestion-item" onmousedown="getRepList('${type}').push('${v.replace(/'/g, "\\'")}');renderRepChips('${type}');document.getElementById('rep${capitalize(type)}Input').value='';hideRepSuggestions('${type}')">${escHtml(v)}</div>`
+  ).join('');
+  container.classList.add('open');
+}
+
+function hideRepSuggestions(type) {
+  document.getElementById('rep' + capitalize(type) + 'Suggestions').classList.remove('open');
 }
 
 function capitalize(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
 
-function getRepValues(type) {
-  const toggle = document.getElementById('rep' + capitalize(type) + 'Toggle');
-  if (!toggle.checked) return [];
-  const checked = [];
-  document.querySelectorAll('.rep-' + type + '-opt:checked').forEach(cb => checked.push(cb.value));
-  return checked;
-}
-
-function setRepValues(type, values) {
-  const toggle = document.getElementById('rep' + capitalize(type) + 'Toggle');
-  const opts = document.getElementById('rep' + capitalize(type) + 'Options');
-  if (values && values.length > 0) {
-    toggle.checked = true;
-    opts.classList.remove('hidden');
-    document.querySelectorAll('.rep-' + type + '-opt').forEach(cb => {
-      cb.checked = values.includes(cb.value);
-    });
-  } else {
-    toggle.checked = false;
-    opts.classList.add('hidden');
-    document.querySelectorAll('.rep-' + type + '-opt').forEach(cb => cb.checked = false);
-  }
-}
-
 function resetRep() {
-  ['lgbtq', 'disability'].forEach(type => setRepValues(type, []));
+  currentLgbtq = [];
+  currentDisability = [];
+  renderRepChips('lgbtq');
+  renderRepChips('disability');
 }
 
 // ── Add/Edit Modal ──
@@ -768,11 +797,12 @@ function openEditModal(id) {
   document.getElementById('mangaReadingStatus').value = m.readingStatus || 'not-read';
   document.getElementById('lookupQuery').value = '';
   document.getElementById('lookupResults').innerHTML = '';
-  setRepValues('lgbtq', m.lgbtq || []);
-  setRepValues('disability', m.disability || []);
+  currentLgbtq = [...(m.lgbtq || [])];
+  currentDisability = [...(m.disability || [])];
   setStorageValues(m.storage || []);
   updateRatingDisplay();
   renderTagChips('genres'); renderTagChips('themes');
+  renderRepChips('lgbtq'); renderRepChips('disability');
   document.getElementById('addModal').classList.add('open');
 }
 
@@ -816,8 +846,8 @@ function saveManga() {
     genres: [...currentGenres],
     themes: [...currentThemes],
     storage: getStorageValues(),
-    lgbtq: getRepValues('lgbtq'),
-    disability: getRepValues('disability'),
+    lgbtq: [...currentLgbtq],
+    disability: [...currentDisability],
   };
 
   // Duplicate check
@@ -1047,7 +1077,7 @@ function openDetail(id) {
 
   const genreLine = (m.genres || []).length ? `<div class="detail-info-line"><span class="info-label">Genre:</span> ${(m.genres || []).map(g => escHtml(g)).join(', ')}</div>` : '';
 
-  const storageLine = (m.storage || []).length ? `<div class="detail-info-line"><span class="info-label">Storage:</span> ${(m.storage || []).map(s => escHtml(s)).join(', ')}</div>` : '';
+  const storageEditor = `<div class="detail-storage-editor"><span class="info-label">Storage:</span> <span class="detail-storage-opts">${STORAGE_OPTIONS.map(s => `<label class="det-storage-label"><input type="checkbox" value="${s}" ${(m.storage || []).includes(s) ? 'checked' : ''} onchange="toggleDetailStorage('${m.id}','${s}',this.checked)"> ${escHtml(s)}</label>`).join('')}</span></div>`;
 
   const themeLine = (m.themes || []).length ? `<div class="detail-info-line"><span class="info-label">Theme:</span> ${(m.themes || []).map(t => escHtml(t)).join(', ')}</div>` : '';
 
@@ -1058,21 +1088,18 @@ function openDetail(id) {
   const repLine = repParts.length ? `<div class="detail-info-line"><span class="info-label">Representation:</span> ${repParts.join(', ')}</div>` : '';
 
   // Representation editor — 2-column grid layout, click-to-expand
-  const lgbtqHasTags = m.lgbtq && m.lgbtq.length;
-  const disHasTags = m.disability && m.disability.length;
+  // Representation editor — two chip inputs side by side, no collapse
   let repEditor = '<div class="detail-rep-editor"><div class="detail-rep-grid">';
   // Column 1: LGBTQ+
   repEditor += '<div class="detail-rep-col">';
-  repEditor += `<div class="rep-toggle-row${lgbtqHasTags ? ' expanded' : ''}" onclick="toggleRepExpand('lgbtq')"><span class="rep-indicator">›</span><span class="rep-label">LGBTQ+</span></div>`;
-  repEditor += '<div class="rep-sub-options" id="detRepLgbtqOpts" style="' + (lgbtqHasTags ? '' : 'display:none') + '">';
-  repEditor += `<div class="det-inline-tags-wrap">${(m.lgbtq || []).map(v => `<span class="det-rep-tag" onclick="removeDetailRepTag('${m.id}','lgbtq','${v.replace(/'/g, "\\'")}')">${escHtml(v)} &times;</span>`).join('')}<input type="text" class="det-rep-input" id="detRepLgbtqInput" placeholder="Add..." onkeydown="if(event.key==='Enter'){event.preventDefault();addDetailRepTag('${m.id}','lgbtq',this.value);this.value='';}" /></div>`;
-  repEditor += '</div></div>';
+  repEditor += '<div class="rep-col-label">LGBTQ+</div>';
+  repEditor += `<div class="autocomplete-wrap"><div class="det-inline-tags-wrap" onclick="document.getElementById('detRepLgbtqInput').focus()">${(m.lgbtq || []).map(v => `<span class="det-rep-tag" onclick="event.stopPropagation();removeDetailRepTag('${m.id}','lgbtq','${v.replace(/'/g, "\\'")}')">${escHtml(v)} &times;</span>`).join('')}<input type="text" class="det-rep-input" id="detRepLgbtqInput" placeholder="${(m.lgbtq || []).length ? '' : 'Add...'}" onkeydown="if(event.key==='Enter'){event.preventDefault();addDetailRepTag('${m.id}','lgbtq',this.value);this.value='';hideDetailAutocomplete();}" oninput="showDetailRepAutocomplete(this,'lgbtq','${m.id}')" autocomplete="off"></div><div class="autocomplete-list" id="detRepLgbtqAutocomplete"></div></div>`;
+  repEditor += '</div>';
   // Column 2: Disability
   repEditor += '<div class="detail-rep-col">';
-  repEditor += `<div class="rep-toggle-row${disHasTags ? ' expanded' : ''}" onclick="toggleRepExpand('disability')"><span class="rep-indicator">›</span><span class="rep-label">Disability</span></div>`;
-  repEditor += '<div class="rep-sub-options" id="detRepDisOpts" style="' + (disHasTags ? '' : 'display:none') + '">';
-  repEditor += `<div class="det-inline-tags-wrap">${(m.disability || []).map(v => `<span class="det-rep-tag" onclick="removeDetailRepTag('${m.id}','disability','${v.replace(/'/g, "\\'")}')">${escHtml(v)} &times;</span>`).join('')}<input type="text" class="det-rep-input" id="detRepDisInput" placeholder="Add..." onkeydown="if(event.key==='Enter'){event.preventDefault();addDetailRepTag('${m.id}','disability',this.value);this.value='';}" /></div>`;
-  repEditor += '</div></div>';
+  repEditor += '<div class="rep-col-label">Disability</div>';
+  repEditor += `<div class="autocomplete-wrap"><div class="det-inline-tags-wrap" onclick="document.getElementById('detRepDisInput').focus()">${(m.disability || []).map(v => `<span class="det-rep-tag" onclick="event.stopPropagation();removeDetailRepTag('${m.id}','disability','${v.replace(/'/g, "\\'")}')">${escHtml(v)} &times;</span>`).join('')}<input type="text" class="det-rep-input" id="detRepDisInput" placeholder="${(m.disability || []).length ? '' : 'Add...'}" onkeydown="if(event.key==='Enter'){event.preventDefault();addDetailRepTag('${m.id}','disability',this.value);this.value='';hideDetailAutocomplete();}" oninput="showDetailRepAutocomplete(this,'disability','${m.id}')" autocomplete="off"></div><div class="autocomplete-list" id="detRepDisAutocomplete"></div></div>`;
+  repEditor += '</div>';
   repEditor += '</div></div>';
 
   // Romaji title — show if it exists, even if same as title (AniList romaji is the Japanese reading)
@@ -1139,7 +1166,7 @@ function openDetail(id) {
         ${demoLine}
         ${countLine}
         ${genreLine}
-        ${storageLine}
+        ${storageEditor}
         ${repLine}
       </div>
     </div>
@@ -1155,21 +1182,13 @@ function openDetail(id) {
 
 function closeDetailModal() { document.getElementById('detailModal').classList.remove('open'); viewingId = null; }
 
-// Toggle detail modal rep sub-options visibility (click-to-expand)
-function toggleRepExpand(type) {
-  const optsId = type === 'lgbtq' ? 'detRepLgbtqOpts' : 'detRepDisOpts';
-  const optsEl = document.getElementById(optsId);
-  const toggleRow = optsEl.previousElementSibling;
-  const isExpanded = toggleRow.classList.contains('expanded');
-  if (isExpanded) {
-    toggleRow.classList.remove('expanded');
-    optsEl.style.display = 'none';
-  } else {
-    toggleRow.classList.add('expanded');
-    optsEl.style.display = '';
-    const inputId = type === 'lgbtq' ? 'detRepLgbtqInput' : 'detRepDisInput';
-    setTimeout(() => { const inp = document.getElementById(inputId); if (inp) inp.focus(); }, 50);
-  }
+function toggleDetailStorage(id, value, checked) {
+  const m = manga.find(x => x.id === id);
+  if (!m) return;
+  if (!m.storage) m.storage = [];
+  if (checked && !m.storage.includes(value)) m.storage.push(value);
+  if (!checked) m.storage = m.storage.filter(s => s !== value);
+  save(); renderManga();
 }
 
 // Add a rep tag from input field
@@ -1195,6 +1214,24 @@ function removeDetailRepTag(id, field, value) {
   renderManga();
   renderSidebar();
   openDetail(id);
+}
+
+function showDetailRepAutocomplete(input, field, id) {
+  const val = input.value.trim().toLowerCase();
+  const acId = field === 'lgbtq' ? 'detRepLgbtqAutocomplete' : 'detRepDisAutocomplete';
+  const container = document.getElementById(acId);
+  if (!val) { container.classList.remove('open'); return; }
+  // Collect all existing values for this field across library
+  const all = new Set();
+  manga.forEach(m => { (m[field] || []).forEach(v => all.add(v)); });
+  const m = manga.find(x => x.id === id);
+  const existing = m?.[field] || [];
+  const matches = [...all].filter(t => t.toLowerCase().includes(val) && !existing.some(e => e.toLowerCase() === t.toLowerCase()));
+  if (!matches.length) { container.classList.remove('open'); return; }
+  container.innerHTML = matches.map(t =>
+    `<div class="autocomplete-item" onmousedown="addDetailRepTag('${id}','${field}','${t.replace(/'/g, "\\'")}');document.getElementById('${field === 'lgbtq' ? 'detRepLgbtqInput' : 'detRepDisInput'}').value='';">${escHtml(t)}</div>`
+  ).join('');
+  container.classList.add('open');
 }
 
 // Parse date field (supports "YYYY-MM", "Mon YYYY", or old "YYYY-MM-DD")
