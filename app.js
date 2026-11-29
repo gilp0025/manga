@@ -1,25 +1,27 @@
 // ── State ──
 let ghConfig = null;
 let fileSha = null;
+let synopsesSha = null;
 let manga = [];
+let synopses = {};
 let currentReadingFilter = 'all';
 let currentDemographic = null;
 let currentGenre = null;
-let currentTag = null;
+let currentStorageFilter = null;
 let currentPubStatus = null;
 let currentRepFilter = null; // 'lgbtq', 'disability', or a specific sub like 'lgbtq:gay'
 let editingId = null;
 let viewingId = null;
 let currentGenres = [];
-let currentTags = [];
 let currentThemes = [];
 let currentRating = 0;
 let saveTimeout = null;
-let tagManagerType = 'tags'; // 'tags', 'genres', or 'themes'
+let tagManagerType = 'genres'; // 'genres' or 'themes'
 let currentAlphaFilter = null;
 let currentThemeFilter = null;
 let currentRatingFilter = null;
-let sidebarCollapsed = { demographic: false, representation: true, genre: true, themes: true, tags: true };
+let sidebarCollapsed = { demographic: false, representation: true, genre: true, themes: true, storage: true };
+const STORAGE_OPTIONS = ['laptop', 'hd', 'kobo'];
 
 // ── GitHub Storage ──
 function loadConfig() {
@@ -63,22 +65,29 @@ async function saveSetup() {
     saveConfig(); closeSetupModal(); renderManga();
   } catch(e) {
     if (e.message === 'NOT_FOUND') {
-      try { await saveToGitHub(); saveConfig(); closeSetupModal(); renderManga(); }
+      try { await saveToGitHub(); await saveSynopsesToGitHub(); saveConfig(); closeSetupModal(); renderManga(); }
       catch(e2) { errEl.textContent = 'Could not create library file. Check token and repo.'; errEl.style.display = 'block'; ghConfig = null; }
     } else { errEl.textContent = e.message || 'Connection failed.'; errEl.style.display = 'block'; ghConfig = null; }
   }
 }
 
-async function loadFromGitHub() {
-  const url = `https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/library.json`;
+async function loadGitHubFile(filename) {
+  const url = `https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/${filename}`;
   const res = await fetch(url, { headers: { 'Authorization': `Bearer ${ghConfig.token}`, 'Accept': 'application/vnd.github.v3+json' } });
-  if (res.status === 404) throw new Error('NOT_FOUND');
+  if (res.status === 404) return null;
   if (res.status === 401 || res.status === 403) throw new Error('Authentication failed.');
   if (!res.ok) throw new Error(`GitHub returned ${res.status}`);
   const data = await res.json();
-  fileSha = data.sha;
   const content = decodeURIComponent(escape(atob(data.content.replace(/\n/g, ''))));
-  manga = JSON.parse(content);
+  return { sha: data.sha, data: JSON.parse(content) };
+}
+
+async function loadFromGitHub() {
+  const libResult = await loadGitHubFile('library.json');
+  if (!libResult) throw new Error('NOT_FOUND');
+  fileSha = libResult.sha;
+  manga = libResult.data;
+
   // Normalize legacy field names
   manga.forEach(m => {
     if (m.publicationStatus) {
@@ -86,22 +95,68 @@ async function loadFromGitHub() {
       delete m.publicationStatus;
     }
     if (!m.pubStatus) m.pubStatus = 'unknown';
-    // Normalize demographic spelling
     if (m.demographic === 'shonen') m.demographic = 'shounen';
     if (m.demographic === 'shojo') m.demographic = 'shoujo';
+    // Migrate legacy tags → storage + themes
+    if (m.tags) {
+      const storageTags = ['laptop', 'hd', 'kobo'];
+      const storageVals = [];
+      const themeVals = [];
+      m.tags.forEach(t => {
+        if (storageTags.includes(t.toLowerCase())) storageVals.push(t.toLowerCase());
+        else themeVals.push(t);
+      });
+      if (storageVals.length) m.storage = [...new Set([...(m.storage || []), ...storageVals])];
+      if (themeVals.length) m.themes = [...new Set([...(m.themes || []), ...themeVals])];
+      delete m.tags;
+    }
   });
+
+  // Load synopses
+  const synResult = await loadGitHubFile('synopses.json');
+  if (synResult) {
+    synopsesSha = synResult.sha;
+    synopses = synResult.data;
+  } else {
+    synopses = {};
+    synopsesSha = null;
+  }
+}
+
+function cleanForSave(entries) {
+  return entries.map(m => {
+    const clean = {};
+    for (const [key, val] of Object.entries(m)) {
+      if (key === 'synopsis') continue; // synopses stored separately
+      if (val === '' || val === null || val === undefined) continue;
+      if (Array.isArray(val) && val.length === 0) continue;
+      if (key === 'rating' && val === 0) continue;
+      if (key === 'reread' && val === false) continue;
+      clean[key] = val;
+    }
+    return clean;
+  });
+}
+
+async function saveGitHubFile(filename, data, sha) {
+  const url = `https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/${filename}`;
+  const content = btoa(unescape(encodeURIComponent(JSON.stringify(data, null, 2))));
+  const body = { message: `Update ${filename.replace('.json','')} (${new Date().toISOString().split('T')[0]})`, content };
+  if (sha) body.sha = sha;
+  const res = await fetch(url, { method: 'PUT', headers: { 'Authorization': `Bearer ${ghConfig.token}`, 'Accept': 'application/vnd.github.v3+json', 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  if (!res.ok) { const err = await res.json().catch(() => ({})); throw new Error(err.message || `Save failed (${res.status})`); }
+  const result = await res.json();
+  return result.content.sha;
 }
 
 async function saveToGitHub() {
   if (!ghConfig) return;
-  const url = `https://api.github.com/repos/${ghConfig.user}/${ghConfig.repo}/contents/library.json`;
-  const content = btoa(unescape(encodeURIComponent(JSON.stringify(manga, null, 2))));
-  const body = { message: `Update library (${new Date().toISOString().split('T')[0]})`, content };
-  if (fileSha) body.sha = fileSha;
-  const res = await fetch(url, { method: 'PUT', headers: { 'Authorization': `Bearer ${ghConfig.token}`, 'Accept': 'application/vnd.github.v3+json', 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-  if (!res.ok) { const err = await res.json().catch(() => ({})); throw new Error(err.message || `Save failed (${res.status})`); }
-  const data = await res.json();
-  fileSha = data.content.sha;
+  fileSha = await saveGitHubFile('library.json', cleanForSave(manga), fileSha);
+}
+
+async function saveSynopsesToGitHub() {
+  if (!ghConfig) return;
+  synopsesSha = await saveGitHubFile('synopses.json', synopses, synopsesSha);
 }
 
 function save() {
@@ -279,7 +334,7 @@ function renderManga() {
     if (currentReadingFilter !== 'all' && m.readingStatus !== currentReadingFilter) return false;
     if (currentDemographic && m.demographic !== currentDemographic) return false;
     if (currentGenre && !(m.genres || []).includes(currentGenre)) return false;
-    if (currentTag && !(m.tags || []).includes(currentTag)) return false;
+    if (currentStorageFilter && !(m.storage || []).includes(currentStorageFilter)) return false;
     if (currentThemeFilter && !(m.themes || []).includes(currentThemeFilter)) return false;
     if (currentPubStatus && m.pubStatus !== currentPubStatus) return false;
     if (currentRatingFilter !== null && (m.rating || 0) !== currentRatingFilter) return false;
@@ -296,7 +351,7 @@ function renderManga() {
       if (currentRepFilter.startsWith('disability:') && (!m.disability || !m.disability.includes(currentRepFilter.split(':')[1]))) return false;
     }
     if (query) {
-      const searchable = [m.title, m.author, ...(m.genres || []), ...(m.tags || []), ...(m.themes || []), m.demographic || '', ...(m.lgbtq || []), ...(m.disability || [])].join(' ').toLowerCase();
+      const searchable = [m.title, m.author, ...(m.genres || []), ...(m.storage || []), ...(m.themes || []), m.demographic || '', ...(m.lgbtq || []), ...(m.disability || [])].join(' ').toLowerCase();
       return searchable.includes(query);
     }
     return true;
@@ -342,8 +397,12 @@ function renderManga() {
     // Theme line
     const themeLine = (m.themes || []).length ? `<div class="manga-info-line"><span class="info-label">Theme:</span> ${(m.themes || []).map(t => escHtml(t)).join(', ')}</div>` : '';
 
-    // Synopsis preview (2 lines truncated)
-    const synopsisPreview = m.synopsis ? `<div class="manga-synopsis-preview">${escHtml(m.synopsis)}</div>` : '';
+    // Storage line
+    const storageLine = (m.storage || []).length ? `<div class="manga-info-line"><span class="info-label">Storage:</span> ${(m.storage || []).map(s => escHtml(s)).join(', ')}</div>` : '';
+
+    // Synopsis preview (2 lines truncated) — from synopses object
+    const synText = synopses[m.id] || '';
+    const synopsisPreview = synText ? `<div class="manga-synopsis-preview">${escHtml(synText)}</div>` : '';
 
     // Clickable rating stars
     const cardRating = clickableStarsHtml(m.id, m.rating || 0);
@@ -377,6 +436,7 @@ function renderManga() {
         ${countLine}
         ${genreText}
         ${themeLine}
+        ${storageLine}
         ${repLine}
         <div class="manga-card-footer">
           ${dropdownHtml}
@@ -453,18 +513,18 @@ function renderSidebar() {
     html += '</div></div>';
   }
 
-  // Tag counts (collapsible)
-  const tagCounts = {};
-  manga.forEach(m => { (m.tags || []).forEach(t => { tagCounts[t] = (tagCounts[t] || 0) + 1; }); });
-  const sortedTags = Object.keys(tagCounts).sort((a, b) => a.localeCompare(b));
+  // Storage counts (collapsible)
+  const storageCounts = {};
+  manga.forEach(m => { (m.storage || []).forEach(s => { storageCounts[s] = (storageCounts[s] || 0) + 1; }); });
+  const sortedStorage = STORAGE_OPTIONS.filter(s => storageCounts[s]);
 
-  if (sortedTags.length > 0) {
-    const tagCollapsed = sidebarCollapsed.tags;
-    html += '<div class="sidebar-section"><div class="sidebar-heading collapsible' + (tagCollapsed ? ' collapsed' : '') + '" onclick="toggleSidebarCollapse(\'tags\')"><span>Tags</span><div style="display:flex;align-items:center;gap:0.5rem;"><span class="sidebar-edit" onclick="event.stopPropagation();openTagManager(\'tags\')">edit</span><span class="collapse-chevron">›</span></div></div>';
-    html += '<div class="sidebar-section-items' + (tagCollapsed ? ' collapsed' : '') + '">';
-    sortedTags.forEach(t => {
-      const active = currentTag === t ? ' active' : '';
-      html += `<div class="sidebar-item${active}" onclick="toggleTag('${t.replace(/'/g, "\\'")}')"><span class="sidebar-item-name">${escHtml(t)}</span><span class="sidebar-item-count">${tagCounts[t]}</span></div>`;
+  if (sortedStorage.length > 0) {
+    const storageCollapsed = sidebarCollapsed.storage;
+    html += '<div class="sidebar-section"><div class="sidebar-heading collapsible' + (storageCollapsed ? ' collapsed' : '') + '" onclick="toggleSidebarCollapse(\'storage\')"><span>Storage</span><span class="collapse-chevron">›</span></div>';
+    html += '<div class="sidebar-section-items' + (storageCollapsed ? ' collapsed' : '') + '">';
+    sortedStorage.forEach(s => {
+      const active = currentStorageFilter === s ? ' active' : '';
+      html += `<div class="sidebar-item${active}" onclick="toggleStorage('${s}')"><span class="sidebar-item-name">${escHtml(s)}</span><span class="sidebar-item-count">${storageCounts[s]}</span></div>`;
     });
     html += '</div></div>';
   }
@@ -505,7 +565,7 @@ function renderSidebar() {
 
 // ── Filters ──
 function clearFilters() {
-  currentDemographic = null; currentGenre = null; currentTag = null;
+  currentDemographic = null; currentGenre = null; currentStorageFilter = null;
   currentPubStatus = null; currentRepFilter = null; currentThemeFilter = null;
   currentAlphaFilter = null; currentRatingFilter = null;
   const ratDd = document.getElementById('ratingFilterDropdown');
@@ -523,7 +583,7 @@ function setReadingFilter(v) {
 
 function toggleDemographic(d) { currentDemographic = currentDemographic === d ? null : d; renderManga(); }
 function toggleGenre(g) { currentGenre = currentGenre === g ? null : g; renderManga(); }
-function toggleTag(t) { currentTag = currentTag === t ? null : t; renderManga(); }
+function toggleStorage(s) { currentStorageFilter = currentStorageFilter === s ? null : s; renderManga(); }
 function toggleRep(r) { currentRepFilter = currentRepFilter === r ? null : r; renderManga(); }
 function togglePubStatus(s) { currentPubStatus = currentPubStatus === s ? null : s; renderManga(); }
 function toggleTheme(t) { currentThemeFilter = currentThemeFilter === t ? null : t; renderManga(); }
@@ -569,8 +629,8 @@ function renderActiveFilters() {
   if (currentThemeFilter) {
     chips.push({ label: currentThemeFilter, clear: "clearOneFilter('theme')" });
   }
-  if (currentTag) {
-    chips.push({ label: currentTag, clear: "clearOneFilter('tag')" });
+  if (currentStorageFilter) {
+    chips.push({ label: currentStorageFilter, clear: "clearOneFilter('storage')" });
   }
   if (currentRepFilter) {
     const repLabel = currentRepFilter.includes(':') ? currentRepFilter.split(':')[1] : (currentRepFilter === 'lgbtq' ? 'LGBTQ+' : 'Disability');
@@ -597,7 +657,7 @@ function clearOneFilter(type) {
   else if (type === 'demographic') currentDemographic = null;
   else if (type === 'genre') currentGenre = null;
   else if (type === 'theme') currentThemeFilter = null;
-  else if (type === 'tag') currentTag = null;
+  else if (type === 'storage') currentStorageFilter = null;
   else if (type === 'rep') currentRepFilter = null;
   else if (type === 'alpha') currentAlphaFilter = null;
   renderManga();
@@ -667,7 +727,7 @@ function resetRep() {
 // ── Add/Edit Modal ──
 function openAddModal() {
   editingId = null;
-  currentGenres = []; currentTags = []; currentThemes = []; currentRating = 0;
+  currentGenres = []; currentThemes = []; currentRating = 0;
   clearFormError();
   document.getElementById('addModalTitle').textContent = 'Add Manga';
   document.getElementById('mangaTitle').value = '';
@@ -682,8 +742,9 @@ function openAddModal() {
   document.getElementById('lookupQuery').value = '';
   document.getElementById('lookupResults').innerHTML = '';
   resetRep();
+  resetStorage();
   updateRatingDisplay();
-  renderTagChips('genres'); renderTagChips('tags'); renderTagChips('themes');
+  renderTagChips('genres'); renderTagChips('themes');
   document.getElementById('addModal').classList.add('open');
 }
 
@@ -692,7 +753,6 @@ function openEditModal(id) {
   if (!m) return;
   editingId = id;
   currentGenres = [...(m.genres || [])];
-  currentTags = [...(m.tags || [])];
   currentThemes = [...(m.themes || [])];
   currentRating = m.rating || 0;
   clearFormError();
@@ -700,7 +760,7 @@ function openEditModal(id) {
   document.getElementById('mangaTitle').value = m.title || '';
   document.getElementById('mangaAuthor').value = m.author || '';
   document.getElementById('mangaCover').value = m.cover || '';
-  document.getElementById('mangaSynopsis').value = m.synopsis || '';
+  document.getElementById('mangaSynopsis').value = synopses[m.id] || '';
   document.getElementById('mangaVolumes').value = m.volumes || '';
   document.getElementById('mangaChapters').value = m.chapters || '';
   document.getElementById('mangaDemographic').value = m.demographic || '';
@@ -710,8 +770,9 @@ function openEditModal(id) {
   document.getElementById('lookupResults').innerHTML = '';
   setRepValues('lgbtq', m.lgbtq || []);
   setRepValues('disability', m.disability || []);
+  setStorageValues(m.storage || []);
   updateRatingDisplay();
-  renderTagChips('genres'); renderTagChips('tags'); renderTagChips('themes');
+  renderTagChips('genres'); renderTagChips('themes');
   document.getElementById('addModal').classList.add('open');
 }
 
@@ -720,15 +781,32 @@ function closeAddModal() { document.getElementById('addModal').classList.remove(
 function showFormError(msg) { const e = document.getElementById('formError'); e.textContent = msg; e.style.display = 'block'; }
 function clearFormError() { const e = document.getElementById('formError'); e.textContent = ''; e.style.display = 'none'; }
 
+function getStorageValues() {
+  const checked = [];
+  document.querySelectorAll('.storage-opt:checked').forEach(cb => checked.push(cb.value));
+  return checked;
+}
+
+function setStorageValues(values) {
+  document.querySelectorAll('.storage-opt').forEach(cb => {
+    cb.checked = (values || []).includes(cb.value);
+  });
+}
+
+function resetStorage() {
+  document.querySelectorAll('.storage-opt').forEach(cb => cb.checked = false);
+}
+
 function saveManga() {
   const title = document.getElementById('mangaTitle').value.trim();
   if (!title) { document.getElementById('mangaTitle').focus(); return; }
+
+  const synopsisText = document.getElementById('mangaSynopsis').value.trim();
 
   const data = {
     title,
     author: document.getElementById('mangaAuthor').value.trim(),
     cover: document.getElementById('mangaCover').value.trim(),
-    synopsis: document.getElementById('mangaSynopsis').value.trim(),
     volumes: document.getElementById('mangaVolumes').value.trim(),
     chapters: document.getElementById('mangaChapters').value.trim(),
     demographic: document.getElementById('mangaDemographic').value,
@@ -736,8 +814,8 @@ function saveManga() {
     readingStatus: document.getElementById('mangaReadingStatus').value,
     rating: currentRating,
     genres: [...currentGenres],
-    tags: [...currentTags],
     themes: [...currentThemes],
+    storage: getStorageValues(),
     lgbtq: getRepValues('lgbtq'),
     disability: getRepValues('disability'),
   };
@@ -749,30 +827,48 @@ function saveManga() {
     if (dup) { showFormError(`"${dup.title}" is already in your library.`); return; }
   }
 
+  let mangaId;
   if (editingId) {
     const idx = manga.findIndex(m => m.id === editingId);
     if (idx > -1) {
       data.id = editingId;
       data.dateAdded = manga[idx].dateAdded;
-      data.readStart = manga[idx].readStart || '';
-      data.readFinish = manga[idx].readFinish || '';
-      data.titleRomaji = manga[idx].titleRomaji || '';
-      data.reread = manga[idx].reread || false;
+      data.readStart = manga[idx].readStart;
+      data.readFinish = manga[idx].readFinish;
+      data.titleRomaji = manga[idx].titleRomaji;
+      data.reread = manga[idx].reread;
       manga[idx] = data;
+      mangaId = editingId;
     }
   } else {
     data.id = genId();
     data.dateAdded = new Date().toISOString().split('T')[0];
     manga.push(data);
+    mangaId = data.id;
   }
 
-  save(); closeAddModal(); renderManga();
+  // Save synopsis separately
+  if (synopsisText) {
+    synopses[mangaId] = synopsisText;
+  } else {
+    delete synopses[mangaId];
+  }
+
+  save(); saveSynopsis(); closeAddModal(); renderManga();
   if (viewingId === editingId) openDetail(editingId);
 }
 
+function saveSynopsis() {
+  if (saveTimeout?._syn) clearTimeout(saveTimeout._syn);
+  saveTimeout._syn = setTimeout(async () => {
+    try { await saveSynopsesToGitHub(); }
+    catch(e) { /* synopsis save failure is non-critical */ }
+  }, 3000);
+}
+
 // ── Tags / Genres input ──
-function getList(type) { return type === 'genres' ? currentGenres : type === 'themes' ? currentThemes : currentTags; }
-function setList(type, v) { if (type === 'genres') currentGenres = v; else if (type === 'themes') currentThemes = v; else currentTags = v; }
+function getList(type) { return type === 'genres' ? currentGenres : currentThemes; }
+function setList(type, v) { if (type === 'genres') currentGenres = v; else currentThemes = v; }
 
 function renderTagChips(type) {
   const wrap = document.getElementById(type + 'Wrap');
@@ -788,7 +884,7 @@ function renderTagChips(type) {
 
 function normalizeTagCase(type, val) {
   // Find existing tag with same text (case-insensitive) and use that casing
-  const field = type === 'genres' ? 'genres' : type === 'themes' ? 'themes' : 'tags';
+  const field = type === 'genres' ? 'genres' : 'themes';
   const lower = val.toLowerCase();
   for (const m of manga) {
     for (const t of (m[field] || [])) {
@@ -816,7 +912,7 @@ function handleTagKey(e, type) {
 
 function getAllExisting(type) {
   const s = new Set();
-  const field = type === 'genres' ? 'genres' : type === 'themes' ? 'themes' : 'tags';
+  const field = type === 'genres' ? 'genres' : 'themes';
   manga.forEach(m => (m[field] || []).forEach(t => s.add(t)));
   return [...s].sort();
 }
@@ -859,7 +955,7 @@ function openTagManager(type) {
 function closeTagManager() { document.getElementById('tagManagerModal').classList.remove('open'); }
 
 function renderTagManagerList() {
-  const field = tagManagerType === 'genres' ? 'genres' : tagManagerType === 'themes' ? 'themes' : 'tags';
+  const field = tagManagerType === 'genres' ? 'genres' : 'themes';
   const counts = {};
   manga.forEach(m => { (m[field] || []).forEach(t => { counts[t] = (counts[t] || 0) + 1; }); });
   const sorted = Object.keys(counts).sort((a, b) => a.localeCompare(b));
@@ -897,7 +993,7 @@ function confirmRename(oldTag) {
   const input = document.getElementById('renameInput');
   const newTag = input.value.trim().toLowerCase();
   if (!newTag || newTag === oldTag) { renderTagManagerList(); return; }
-  const field = tagManagerType === 'genres' ? 'genres' : tagManagerType === 'themes' ? 'themes' : 'tags';
+  const field = tagManagerType === 'genres' ? 'genres' : 'themes';
   const existing = new Set();
   manga.forEach(m => (m[field] || []).forEach(t => existing.add(t)));
 
@@ -913,11 +1009,10 @@ function confirmRename(oldTag) {
 
 function deleteTagItem(tag) {
   if (!confirm(`Remove "${tag}" from all manga?`)) return;
-  const field = tagManagerType === 'genres' ? 'genres' : tagManagerType === 'themes' ? 'themes' : 'tags';
+  const field = tagManagerType === 'genres' ? 'genres' : 'themes';
   manga.forEach(m => { if (m[field]) m[field] = m[field].filter(t => t !== tag); });
   save();
   if (tagManagerType === 'genres' && currentGenre === tag) currentGenre = null;
-  if (tagManagerType === 'tags' && currentTag === tag) currentTag = null;
   if (tagManagerType === 'themes' && currentThemeFilter === tag) currentThemeFilter = null;
   renderTagManagerList(); renderManga();
 }
@@ -952,7 +1047,7 @@ function openDetail(id) {
 
   const genreLine = (m.genres || []).length ? `<div class="detail-info-line"><span class="info-label">Genre:</span> ${(m.genres || []).map(g => escHtml(g)).join(', ')}</div>` : '';
 
-  const tagLine = (m.tags || []).length ? `<div class="detail-info-line"><span class="info-label">Tags:</span> ${(m.tags || []).map(t => escHtml(t)).join(', ')}</div>` : '';
+  const storageLine = (m.storage || []).length ? `<div class="detail-info-line"><span class="info-label">Storage:</span> ${(m.storage || []).map(s => escHtml(s)).join(', ')}</div>` : '';
 
   const themeLine = (m.themes || []).length ? `<div class="detail-info-line"><span class="info-label">Theme:</span> ${(m.themes || []).map(t => escHtml(t)).join(', ')}</div>` : '';
 
@@ -1044,13 +1139,13 @@ function openDetail(id) {
         ${demoLine}
         ${countLine}
         ${genreLine}
-        ${tagLine}
+        ${storageLine}
         ${repLine}
       </div>
     </div>
-    ${m.synopsis ? `<div class="detail-section"><div class="detail-section-label">Synopsis</div><div class="detail-synopsis">${escHtml(m.synopsis)}</div></div>` : ''}
-    <div class="detail-section"><div class="detail-section-label">Tags</div>
-      <div class="autocomplete-wrap"><div class="det-inline-tags-wrap" onclick="document.getElementById('detTagInput').focus()">${(m.tags || []).map(t => `<span class="det-rep-tag" onclick="event.stopPropagation();removeDetailTag('${m.id}','${t.replace(/'/g, "\\'")}')">${escHtml(t)} &times;</span>`).join('')}<input type="text" class="det-rep-input" id="detTagInput" placeholder="${(m.tags || []).length ? '' : 'Add tag...'}" onkeydown="if(event.key==='Enter'){event.preventDefault();addDetailTag('${m.id}',this.value);this.value='';hideDetailAutocomplete();}" oninput="showDetailAutocomplete(this,'tags','${m.id}')" autocomplete="off"></div><div class="autocomplete-list" id="detTagAutocomplete"></div></div>
+    ${synopses[m.id] ? `<div class="detail-section"><div class="detail-section-label">Synopsis</div><div class="detail-synopsis">${escHtml(synopses[m.id])}</div></div>` : ''}
+    <div class="detail-section"><div class="detail-section-label">Themes</div>
+      <div class="autocomplete-wrap"><div class="det-inline-tags-wrap" onclick="document.getElementById('detThemeInput').focus()">${(m.themes || []).map(t => `<span class="det-rep-tag" onclick="event.stopPropagation();removeDetailTheme('${m.id}','${t.replace(/'/g, "\\'")}')">${escHtml(t)} &times;</span>`).join('')}<input type="text" class="det-rep-input" id="detThemeInput" placeholder="${(m.themes || []).length ? '' : 'Add theme...'}" onkeydown="if(event.key==='Enter'){event.preventDefault();addDetailTheme('${m.id}',this.value);this.value='';hideDetailAutocomplete();}" oninput="showDetailAutocomplete(this,'themes','${m.id}')" autocomplete="off"></div><div class="autocomplete-list" id="detThemeAutocomplete"></div></div>
     </div>
     <div class="detail-section"><div class="detail-section-label">Representation</div>${repEditor}</div>
     <div class="detail-section"><div class="detail-section-label">Reading Dates</div>${datesHtml}</div>
@@ -1203,25 +1298,7 @@ function renderAlphaBar() {
   bar.innerHTML = html;
 }
 
-// Detail modal tag/theme functions
-function addDetailTag(id, value) {
-  const raw = value.trim();
-  if (!raw) return;
-  const tag = normalizeTagCase('tags', raw);
-  const m = manga.find(x => x.id === id);
-  if (!m) return;
-  if (!m.tags) m.tags = [];
-  if (!m.tags.some(t => t.toLowerCase() === tag.toLowerCase())) m.tags.push(tag);
-  save(); renderManga(); openDetail(id);
-}
-
-function removeDetailTag(id, value) {
-  const m = manga.find(x => x.id === id);
-  if (!m || !m.tags) return;
-  m.tags = m.tags.filter(t => t !== value);
-  save(); renderManga(); openDetail(id);
-}
-
+// Detail modal theme functions
 function addDetailTheme(id, value) {
   const raw = value.trim();
   if (!raw) return;
@@ -1242,16 +1319,15 @@ function removeDetailTheme(id, value) {
 
 function showDetailAutocomplete(input, type, id) {
   const val = input.value.trim().toLowerCase();
-  const acId = type === 'themes' ? 'detThemeAutocomplete' : 'detTagAutocomplete';
-  const container = document.getElementById(acId);
+  const container = document.getElementById('detThemeAutocomplete');
   if (!val) { container.classList.remove('open'); return; }
   const all = getAllExisting(type);
   const m = manga.find(x => x.id === id);
-  const existing = type === 'themes' ? (m?.themes || []) : (m?.tags || []);
+  const existing = m?.themes || [];
   const matches = all.filter(t => t.toLowerCase().includes(val) && !existing.some(e => e.toLowerCase() === t.toLowerCase()));
   if (!matches.length) { container.classList.remove('open'); return; }
   container.innerHTML = matches.map(t =>
-    `<div class="autocomplete-item" onmousedown="${type === 'themes' ? `addDetailTheme('${id}','${t.replace(/'/g, "\\'")}')` : `addDetailTag('${id}','${t.replace(/'/g, "\\'")}')` };document.getElementById('${type === 'themes' ? 'detThemeInput' : 'detTagInput'}').value='';">${escHtml(t)}</div>`
+    `<div class="autocomplete-item" onmousedown="addDetailTheme('${id}','${t.replace(/'/g, "\\'")}');document.getElementById('detThemeInput').value='';">${escHtml(t)}</div>`
   ).join('');
   container.classList.add('open');
 }
@@ -1276,13 +1352,19 @@ function confirmDelete() { document.getElementById('confirmOverlay').classList.a
 function closeConfirm() { document.getElementById('confirmOverlay').classList.remove('open'); }
 function deleteManga() {
   if (!viewingId) return;
+  delete synopses[viewingId];
   manga = manga.filter(m => m.id !== viewingId);
-  save(); closeConfirm(); closeDetailModal(); renderManga();
+  save(); saveSynopsesToGitHub(); closeConfirm(); closeDetailModal(); renderManga();
 }
 
 // ── Export / Import ──
 function exportLibrary() {
-  const blob = new Blob([JSON.stringify(manga, null, 2)], { type: 'application/json' });
+  // Re-merge synopses into entries for portable export
+  const exportData = manga.map(m => {
+    const syn = synopses[m.id];
+    return syn ? { ...m, synopsis: syn } : { ...m };
+  });
+  const blob = new Blob([JSON.stringify(exportData, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a'); a.href = url;
   a.download = `manga-library-${new Date().toISOString().split('T')[0]}.json`;
@@ -1299,8 +1381,30 @@ function importLibrary(event) {
       if (!Array.isArray(imported)) throw new Error('Invalid');
       const ids = new Set(manga.map(m => m.id));
       let added = 0;
-      imported.forEach(m => { if (!ids.has(m.id)) { manga.push(m); added++; } });
-      save(); renderManga();
+      imported.forEach(m => {
+        if (!ids.has(m.id)) {
+          // Extract synopsis to separate store if present
+          if (m.synopsis) { synopses[m.id] = m.synopsis; delete m.synopsis; }
+          // Migrate tags to storage/themes if importing old format
+          if (m.tags && Array.isArray(m.tags)) {
+            const storageWords = ['laptop', 'hd', 'kobo'];
+            m.tags.forEach(t => {
+              if (storageWords.includes(t.toLowerCase())) {
+                if (!m.storage) m.storage = [];
+                if (!m.storage.includes(t.toLowerCase())) m.storage.push(t.toLowerCase());
+              } else {
+                if (!m.themes) m.themes = [];
+                if (!m.themes.some(th => th.toLowerCase() === t.toLowerCase())) m.themes.push(t);
+              }
+            });
+            delete m.tags;
+          }
+          // Remove deprecated fields
+          delete m.notes; delete m.noteDate;
+          manga.push(m); added++;
+        }
+      });
+      save(); saveSynopsesToGitHub(); renderManga();
       alert(`Imported ${added} new title${added !== 1 ? 's' : ''}. ${imported.length - added} already in library.`);
     } catch(err) { alert('Could not read that file.'); }
   };
@@ -1453,9 +1557,9 @@ async function startAutoPopulate() {
         const cover = result.coverImage?.large || '';
         if (cover && !entry.cover) { entry.cover = cover; changed = true; }
 
-        // Synopsis — only fill if missing
+        // Synopsis — only fill if missing (stored in synopses object)
         const synopsis = cleanSynopsis(result.description);
-        if (synopsis && !entry.synopsis) { entry.synopsis = synopsis; changed = true; }
+        if (synopsis && !synopses[entry.id]) { synopses[entry.id] = synopsis; changed = true; }
 
         // Author — only fill if missing
         const authors = getStaffAuthors(result.staff?.edges);
@@ -1506,7 +1610,7 @@ async function startAutoPopulate() {
     if (saveCounter >= 20) {
       saveCounter = 0;
       document.getElementById('autopopStatus').textContent = 'Saving progress…';
-      try { await saveToGitHub(); } catch(e) {}
+      try { await saveToGitHub(); await saveSynopsesToGitHub(); } catch(e) {}
     }
 
     // Rate limit: AniList allows 90 req/min, so ~700ms between requests
@@ -1515,7 +1619,7 @@ async function startAutoPopulate() {
 
   // Final save
   document.getElementById('autopopStatus').textContent = 'Saving…';
-  try { await saveToGitHub(); } catch(e) {}
+  try { await saveToGitHub(); await saveSynopsesToGitHub(); } catch(e) {}
 
   document.getElementById('autopopTitle').textContent = autopopRunning ? 'Done!' : 'Stopped';
   document.getElementById('autopopStatus').textContent = `${updated} manga updated.`;

@@ -493,6 +493,11 @@ body {
   display: none;
 }
 
+/* Storage checkboxes — no toggle header, show flat */
+#storageOptions {
+  padding-left: 0;
+}
+
 /* Empty State */
 .empty-state {
   grid-column: 1 / -1;

@@ -27,7 +27,7 @@
   <div class="sidebar" id="sidebar"></div>
   <div class="main-content">
     <div class="toolbar">
-      <input type="text" class="search-box" id="searchBox" placeholder="search by title, author, genre, or tag…" oninput="renderManga()">
+      <input type="text" class="search-box" id="searchBox" placeholder="search by title, author, genre, or theme…" oninput="renderManga()">
       <select class="filter-select" id="readingFilter" onchange="setReadingFilter(this.value)">
         <option value="all">all</option>
         <option value="reading">reading</option>
@@ -173,13 +173,14 @@
         </div>
       </div>
 
-      <div class="form-row">
-        <div class="form-group" style="flex:1;">
-          <label class="form-label">Tags (press enter to add)</label>
-          <div class="tags-input-wrap" id="tagsWrap" onclick="document.getElementById('tagsInput').focus()">
-            <input type="text" class="tags-input" id="tagsInput" placeholder="e.g. laptop, kobo, hd…" onkeydown="handleTagKey(event,'tags')" oninput="showTagSuggestions('tags')" autocomplete="off">
+      <div class="form-group">
+        <label class="form-label">Storage</label>
+        <div class="rep-section">
+          <div class="rep-options" id="storageOptions" style="display:flex;">
+            <label><input type="checkbox" value="laptop" class="storage-opt"> Laptop</label>
+            <label><input type="checkbox" value="hd" class="storage-opt"> HD</label>
+            <label><input type="checkbox" value="kobo" class="storage-opt"> Kobo</label>
           </div>
-          <div class="tag-suggestions" id="tagsSuggestions"></div>
         </div>
       </div>
 
@@ -250,11 +251,11 @@
   </div>
 </div>
 
-<!-- Tag Manager Modal -->
+<!-- Tag Manager Modal (Genres & Themes) -->
 <div class="modal-overlay" id="tagManagerModal">
   <div class="modal">
     <div class="modal-header">
-      <h2 id="tagManagerTitle">Edit Tags</h2>
+      <h2 id="tagManagerTitle">Edit Genres</h2>
       <button class="modal-close" onclick="closeTagManager()">&times;</button>
     </div>
     <div class="modal-body">
