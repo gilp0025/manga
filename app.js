@@ -1649,6 +1649,7 @@ async function init() {
       renderManga();
     } catch(e) {
       hideIndicator();
+      console.error('Init load failed:', e);
       openSetupModal();
     }
   } else {
