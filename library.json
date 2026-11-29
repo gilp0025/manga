@@ -2451,7 +2451,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "91"
+    "chapters": "91",
+    "titleRomaji": "Fly Me to the Moon"
   },
   {
     "id": "a2743909a9",
@@ -2473,7 +2474,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "324"
+    "chapters": "324",
+    "titleRomaji": "Shokugeki no Souma"
   },
   {
     "id": "6c4e77f601",
@@ -2496,7 +2498,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Sousou no Frieren"
   },
   {
     "id": "87c7777e75",
@@ -2520,7 +2523,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "137"
+    "chapters": "137",
+    "titleRomaji": "Fruits Basket"
   },
   {
     "id": "c09065c207",
@@ -2542,7 +2546,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "39"
+    "chapters": "39",
+    "titleRomaji": "Fruits Basket: another"
   },
   {
     "id": "52388731d0",
@@ -2566,7 +2571,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "116"
+    "chapters": "116",
+    "titleRomaji": "Hagane no Renkinjutsushi"
   },
   {
     "id": "2112da519b",
@@ -2589,7 +2595,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "84"
+    "chapters": "84",
+    "titleRomaji": "Furare Girl"
   },
   {
     "id": "40dab3a50b",
@@ -2609,7 +2616,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "5"
+    "chapters": "5",
+    "titleRomaji": "Netorareta Hitozuma"
   },
   {
     "id": "a68cff1ced",
@@ -2631,7 +2639,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Fuufu Ijou, Koibito Miman."
   },
   {
     "id": "0dfcf23e66",
@@ -2654,7 +2663,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "51"
+    "chapters": "51",
+    "titleRomaji": "Given"
   },
   {
     "id": "4efd121675",
@@ -2676,7 +2686,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "33"
+    "chapters": "33",
+    "titleRomaji": "Gogogo Go Go Ghost"
   },
   {
     "id": "12b2ff4f6e",
@@ -2701,7 +2712,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "314"
+    "chapters": "314",
+    "titleRomaji": "Golden Kamuy"
   },
   {
     "id": "b126df5ab6",
@@ -2723,7 +2735,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "147"
+    "chapters": "147",
+    "titleRomaji": "Oyasumi Punpun"
   },
   {
     "id": "b4da544e49",
@@ -2744,7 +2757,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished"
+    "pubStatus": "finished",
+    "titleRomaji": "GOSICK"
   },
   {
     "id": "516b55cd31",
@@ -2766,7 +2780,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Grand Blue"
   },
   {
     "id": "f7faba66a9",
@@ -2788,7 +2803,8 @@
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing"
+    "pubStatus": "ongoing",
+    "titleRomaji": "Grand Blue"
   },
   {
     "id": "e924ee0735",
@@ -2810,7 +2826,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "404"
+    "chapters": "404",
+    "titleRomaji": "Haikyuu!!"
   },
   {
     "id": "7e5add9bb4",
@@ -2830,7 +2847,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "1"
+    "chapters": "1",
+    "titleRomaji": "Haikyuu!!"
   },
   {
     "id": "19a84c8e0b",
@@ -2852,7 +2870,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "46"
+    "chapters": "46",
+    "titleRomaji": "Hapi Mari: Happy Marriage!?"
   },
   {
     "id": "a02b0e9293",
@@ -2874,7 +2893,8 @@
     "noteDate": null,
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
-    "chapters": "40"
+    "chapters": "40",
+    "titleRomaji": "Thomas no Shinzou"
   },
   {
     "id": "7dee80ac76",
