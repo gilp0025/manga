@@ -1684,7 +1684,9 @@
     ],
     "readingStatus": "read",
     "rating": 2,
-    "tags": [],
+    "tags": [
+      "steampunk"
+    ],
     "notes": "",
     "noteDate": null,
     "dateAdded": "2026-11-27",
