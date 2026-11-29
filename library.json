@@ -3515,8 +3515,8 @@
       "fantasy",
       "romance"
     ],
-    "readingStatus": "not-read",
-    "rating": 0,
+    "readingStatus": "read",
+    "rating": 1,
     "tags": [],
     "notes": "",
     "noteDate": null,
