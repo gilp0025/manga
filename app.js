@@ -458,7 +458,7 @@ function renderSidebar() {
 
   html += '<div class="sidebar-section"><div class="sidebar-heading">Shelves</div>';
   for (const [key, label] of Object.entries(readLabels)) {
-    const active = currentReadingFilter === key && !currentDemographic && !currentGenre && !currentTag && !currentPubStatus && !currentRepFilter && !currentThemeFilter && !currentAlphaFilter && !currentRatingFilter ? ' active' : '';
+    const active = currentReadingFilter === key && !currentDemographic && !currentGenre && !currentStorageFilter && !currentPubStatus && !currentRepFilter && !currentThemeFilter && !currentAlphaFilter && !currentRatingFilter ? ' active' : '';
     html += `<div class="sidebar-item${active}" onclick="clearFilters();setReadingFilter('${key}')"><span class="sidebar-item-name">${label}</span><span class="sidebar-item-count">${readCounts[key]}</span></div>`;
   }
   html += '</div>';
