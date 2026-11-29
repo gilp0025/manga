@@ -3189,7 +3189,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "6",
-    "titleRomaji": "Hidamari ga Kikoeru"
+    "titleRomaji": "Hidamari ga Kikoeru",
+    "disability": [
+      "deaf"
+    ]
   },
   {
     "title": "I Love You So Much, I Hate You",
