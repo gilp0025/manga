@@ -2395,7 +2395,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "40",
-    "titleRomaji": "Thomas no Shinzou"
+    "titleRomaji": "Thomas no Shinzou",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "7dee80ac76",
