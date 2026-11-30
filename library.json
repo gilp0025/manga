@@ -5203,7 +5203,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "108",
-    "titleRomaji": "Queen's Quality"
+    "titleRomaji": "Queen's Quality",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "title": "Rainbow Days",
