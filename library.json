@@ -1431,7 +1431,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "248",
-    "titleRomaji": "Chihayafuru"
+    "titleRomaji": "Chihayafuru",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "3938fcc968",
