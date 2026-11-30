@@ -3609,7 +3609,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "219",
-    "titleRomaji": "Kurosagi"
+    "titleRomaji": "Kurosagi",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "96cb5a7884",
