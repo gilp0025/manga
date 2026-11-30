@@ -3939,7 +3939,13 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "28",
-    "titleRomaji": "Otouto no Otto"
+    "titleRomaji": "Otouto no Otto",
+    "themes": [
+      "grief"
+    ],
+    "lgbtq": [
+      "gay"
+    ]
   },
   {
     "id": "6be77b579f",
