@@ -3868,7 +3868,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "6",
-    "titleRomaji": "My Broken Mariko"
+    "titleRomaji": "My Broken Mariko",
+    "themes": [
+      "grief"
+    ]
   },
   {
     "id": "2be651c688",
