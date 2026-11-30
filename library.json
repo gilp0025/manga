@@ -4383,7 +4383,12 @@
     ],
     "id": "308442ced7",
     "dateAdded": "2026-11-27",
-    "titleRomaji": "ONE PIECE"
+    "titleRomaji": "ONE PIECE",
+    "storage": [
+      "hd",
+      "laptop",
+      "kobo"
+    ]
   },
   {
     "id": "d5540335ad",
