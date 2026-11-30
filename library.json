@@ -471,7 +471,10 @@
     ],
     "id": "43e203a6fe",
     "dateAdded": "2026-11-27",
-    "titleRomaji": "Alice 19th"
+    "titleRomaji": "Alice 19th",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "title": "Alice in Borderland",
