@@ -3401,7 +3401,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "245",
-    "titleRomaji": "Kaze Hikaru"
+    "titleRomaji": "Kaze Hikaru",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "b65c731c49",
