@@ -5305,7 +5305,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "13",
-    "titleRomaji": "Kanojo ga Sukina Mono wa Homo de Atte Boku dewa Nai"
+    "titleRomaji": "Kanojo ga Sukina Mono wa Homo de Atte Boku dewa Nai",
+    "disability": [
+      "mental health"
+    ]
   },
   {
     "id": "b995997c90",
