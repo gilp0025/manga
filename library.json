@@ -8623,7 +8623,8 @@
     "chapters": "176",
     "demographic": "shounen",
     "pubStatus": "finished",
-    "readingStatus": "not-read",
+    "readingStatus": "read",
+    "rating": 4,
     "genres": [
       "comedy",
       "drama",
