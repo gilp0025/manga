@@ -848,7 +848,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "84",
-    "titleRomaji": "BLACK BIRD"
+    "titleRomaji": "BLACK BIRD",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "title": "Black Butler",
