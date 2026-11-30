@@ -1841,7 +1841,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "28",
-    "titleRomaji": "Doubt!!"
+    "titleRomaji": "Doubt!!",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "title": "Doughnuts under a Crescent Moon",
