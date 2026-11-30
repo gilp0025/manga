@@ -6897,7 +6897,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "44",
-    "titleRomaji": "Shigatsu wa Kimi no Uso"
+    "titleRomaji": "Shigatsu wa Kimi no Uso",
+    "disability": [
+      "mental health"
+    ]
   },
   {
     "id": "614cffa523",
