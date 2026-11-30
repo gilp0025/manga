@@ -6370,7 +6370,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "144",
-    "titleRomaji": "Tokyo Ghoul"
+    "titleRomaji": "Tokyo Ghoul",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "b228bff1b3",
