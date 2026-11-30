@@ -285,7 +285,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "10",
-    "titleRomaji": "Afro Samurai"
+    "titleRomaji": "Afro Samurai",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "title": "After the Rain",
