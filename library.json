@@ -1283,7 +1283,10 @@
     "readingStatus": "not-read",
     "dateAdded": "2026-11-27",
     "pubStatus": "ongoing",
-    "titleRomaji": "Bungou Stray Dogs"
+    "titleRomaji": "Bungou Stray Dogs",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "8e992ed832",
