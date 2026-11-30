@@ -3884,7 +3884,11 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "19",
-    "titleRomaji": "Inishie Otaku no Koi Wazurai"
+    "titleRomaji": "Inishie Otaku no Koi Wazurai",
+    "storage": [
+      "hd",
+      "kobo"
+    ]
   },
   {
     "id": "d6023ba58d",
