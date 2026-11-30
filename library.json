@@ -5471,7 +5471,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "30",
-    "titleRomaji": "Solanin"
+    "titleRomaji": "Solanin",
+    "disability": [
+      "mental health"
+    ]
   },
   {
     "id": "630fc9f60e",
