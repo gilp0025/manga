@@ -1384,7 +1384,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "220",
-    "titleRomaji": "Chi's Sweet Home"
+    "titleRomaji": "Chi's Sweet Home",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "2a77c78fb3",
