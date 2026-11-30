@@ -2240,7 +2240,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "137",
-    "titleRomaji": "Fruits Basket"
+    "titleRomaji": "Fruits Basket",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "c09065c207",
