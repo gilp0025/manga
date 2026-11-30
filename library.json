@@ -1455,7 +1455,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "32",
-    "titleRomaji": "Cinderella Closet"
+    "titleRomaji": "Cinderella Closet",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "809949c300",
