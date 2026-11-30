@@ -4450,22 +4450,20 @@
     ]
   },
   {
-    "id": "163d8d4bda",
     "title": "My Solo Exchange Diary",
     "author": "Kabi Nagata",
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx99140-8O9nxn9LVeK5.jpg",
     "volumes": "2",
+    "chapters": "28",
+    "demographic": "josei",
+    "pubStatus": "finished",
+    "readingStatus": "read",
+    "rating": 1,
     "genres": [
       "drama",
       "psychological",
       "slice of life"
     ],
-    "readingStatus": "read",
-    "rating": 1,
-    "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "28",
-    "titleRomaji": "Hitori Koukan Nikki",
     "storage": [
       "hd"
     ],
@@ -4474,7 +4472,10 @@
     ],
     "disability": [
       "mental health"
-    ]
+    ],
+    "id": "163d8d4bda",
+    "dateAdded": "2026-11-27",
+    "titleRomaji": "Hitori Koukan Nikki"
   },
   {
     "title": "Nana",
