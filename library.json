@@ -2256,7 +2256,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "33",
-    "titleRomaji": "Gogogo Go Go Ghost"
+    "titleRomaji": "Gogogo Go Go Ghost",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "12b2ff4f6e",
