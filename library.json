@@ -4621,7 +4621,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "152",
-    "titleRomaji": "Nodame Cantabile"
+    "titleRomaji": "Nodame Cantabile",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "7080036f93",
