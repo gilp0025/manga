@@ -5127,7 +5127,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "9",
-    "titleRomaji": "Sakura Gari"
+    "titleRomaji": "Sakura Gari",
+    "disability": [
+      "mental health"
+    ]
   },
   {
     "title": "Satou-kun ga Shinde kara",
