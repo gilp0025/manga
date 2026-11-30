@@ -363,7 +363,11 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "80",
-    "titleRomaji": "Akame ga Kill!"
+    "titleRomaji": "Akame ga Kill!",
+    "storage": [
+      "hd"
+    ],
+    "rating": 2
   },
   {
     "title": "Yona of the Dawn",
