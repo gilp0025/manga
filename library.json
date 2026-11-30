@@ -2196,26 +2196,26 @@
     "titleRomaji": "Hagane no Renkinjutsushi"
   },
   {
-    "id": "2112da519b",
     "title": "Furare Girl",
     "author": "Kakeru Tsutsumi",
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx104726-Oo5icBaI8lkv.jpg",
     "volumes": "14",
+    "chapters": "84",
     "demographic": "shoujo",
+    "pubStatus": "hiatus",
+    "readingStatus": "reading",
+    "rating": 4,
     "genres": [
       "comedy",
       "romance"
     ],
-    "readingStatus": "reading",
-    "rating": 4,
-    "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "84",
-    "titleRomaji": "Furare Girl",
     "storage": [
       "laptop",
       "hd"
-    ]
+    ],
+    "id": "2112da519b",
+    "dateAdded": "2026-11-27",
+    "titleRomaji": "Furare Girl"
   },
   {
     "title": "Futago",
