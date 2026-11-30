@@ -1408,7 +1408,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "88",
-    "titleRomaji": "Chobits"
+    "titleRomaji": "Chobits",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "0fd9cb147d",
