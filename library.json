@@ -2429,7 +2429,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "147",
-    "titleRomaji": "Oyasumi Punpun"
+    "titleRomaji": "Oyasumi Punpun",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "title": "Gosick",
