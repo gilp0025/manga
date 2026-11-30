@@ -3005,7 +3005,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "6",
-    "titleRomaji": "Jisatsu Circle"
+    "titleRomaji": "Jisatsu Circle",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "e9d6e9ad8c",
