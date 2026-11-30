@@ -6531,7 +6531,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "20",
-    "titleRomaji": "Uzumaki"
+    "titleRomaji": "Uzumaki",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "37b9820ea2",
