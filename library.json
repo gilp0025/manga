@@ -4821,27 +4821,28 @@
     ]
   },
   {
-    "id": "d28eeb60a3",
     "title": "Our Dining Table",
     "author": "Ori Mita",
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx103270-vTQTNVtcl1G6.jpg",
     "volumes": "1",
+    "chapters": "8",
+    "demographic": "seinen",
+    "pubStatus": "finished",
+    "readingStatus": "read",
+    "rating": 4,
     "genres": [
       "romance",
       "slice of life"
     ],
-    "readingStatus": "read",
-    "rating": 4,
-    "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "8",
-    "titleRomaji": "Bokura no Shokutaku",
+    "storage": [
+      "hd"
+    ],
     "lgbtq": [
       "gay"
     ],
-    "storage": [
-      "hd"
-    ]
+    "id": "d28eeb60a3",
+    "dateAdded": "2026-11-27",
+    "titleRomaji": "Bokura no Shokutaku"
   },
   {
     "id": "b7d17ac2db",
