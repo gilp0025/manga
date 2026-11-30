@@ -1000,7 +1000,10 @@
     "themes": [
       "school life"
     ],
-    "titleRomaji": "Ao no Flag"
+    "titleRomaji": "Ao no Flag",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "441f0bad53",
