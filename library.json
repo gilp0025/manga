@@ -1434,7 +1434,10 @@
     "themes": [
       "steampunk"
     ],
-    "titleRomaji": "Chrno Crusade"
+    "titleRomaji": "Chrno Crusade",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "dd201283fd",
