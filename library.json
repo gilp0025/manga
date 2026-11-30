@@ -5281,7 +5281,12 @@
     "pubStatus": "finished",
     "chapters": "288",
     "reread": true,
-    "titleRomaji": "Shaman King"
+    "titleRomaji": "Shaman King",
+    "storage": [
+      "hd",
+      "laptop",
+      "kobo"
+    ]
   },
   {
     "id": "5a45105efe",
