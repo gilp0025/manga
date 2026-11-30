@@ -3739,7 +3739,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "17",
-    "titleRomaji": "Mirai Nikki"
+    "titleRomaji": "Mirai Nikki",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "e702b1eb3f",
