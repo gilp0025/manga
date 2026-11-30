@@ -3462,7 +3462,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "37",
-    "titleRomaji": "Limbo the King"
+    "titleRomaji": "Limbo the King",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "cfd8325fb2",
