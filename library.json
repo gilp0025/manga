@@ -1949,7 +1949,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "113",
-    "titleRomaji": "Elfen Lied"
+    "titleRomaji": "Elfen Lied",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "title": "Even Though We're Adults",
