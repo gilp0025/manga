@@ -763,7 +763,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "110",
-    "titleRomaji": "BANANA FISH"
+    "titleRomaji": "BANANA FISH",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "ecfd5b0f0e",
