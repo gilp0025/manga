@@ -4528,7 +4528,10 @@
     "readingStatus": "not-read",
     "dateAdded": "2026-11-27",
     "pubStatus": "ongoing",
-    "titleRomaji": "Natsume Yuujinchou"
+    "titleRomaji": "Natsume Yuujinchou",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "012bc2c9fb",
