@@ -5419,7 +5419,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "276",
-    "titleRomaji": "SLAM DUNK"
+    "titleRomaji": "SLAM DUNK",
+    "themes": [
+      "basketball"
+    ]
   },
   {
     "id": "fbb4f52e04",
