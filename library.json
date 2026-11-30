@@ -2102,7 +2102,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "87",
-    "titleRomaji": "Fate/stay night"
+    "titleRomaji": "Fate/stay night",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "3ae5167fbe",
