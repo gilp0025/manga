@@ -6029,21 +6029,21 @@
     ]
   },
   {
-    "id": "4930f5914b",
     "title": "The Heroic Legend of Arslan",
-    "author": "Chisato Nakamura, Yoshiki Tanaka",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b81235-HivfdljXfDre.jpg",
-    "volumes": "13",
+    "author": "Hiromu Arakawa, Yoshiki Tanaka",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx81233-axzwSKnMNZ74.jpg",
     "demographic": "shounen",
+    "pubStatus": "ongoing",
+    "readingStatus": "not-read",
     "genres": [
       "action",
       "adventure",
       "drama",
-      "fantasy"
+      "fantasy",
+      "supernatural"
     ],
-    "readingStatus": "not-read",
+    "id": "4930f5914b",
     "dateAdded": "2026-11-27",
-    "pubStatus": "ongoing",
     "titleRomaji": "Arslan Senki"
   },
   {
