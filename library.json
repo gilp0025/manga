@@ -3750,7 +3750,10 @@
     "readingStatus": "not-read",
     "dateAdded": "2026-11-27",
     "pubStatus": "ongoing",
-    "titleRomaji": "Uramichi Oniisan"
+    "titleRomaji": "Uramichi Oniisan",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "d69d28de42",
