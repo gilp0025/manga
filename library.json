@@ -5182,7 +5182,13 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "16",
-    "titleRomaji": "Watashi no Tadashii Onii-chan"
+    "titleRomaji": "Watashi no Tadashii Onii-chan",
+    "disability": [
+      "mental health"
+    ],
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "4900c46b62",
