@@ -2435,7 +2435,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "18",
-    "titleRomaji": "Hello, Melancholic!"
+    "titleRomaji": "Hello, Melancholic!",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "title": "HELLSING",
