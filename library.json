@@ -806,7 +806,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "107",
-    "titleRomaji": "BASARA"
+    "titleRomaji": "BASARA",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "41c71f8fbc",
