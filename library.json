@@ -2800,7 +2800,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "265",
-    "titleRomaji": "I Am a Hero"
+    "titleRomaji": "I Am a Hero",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "56b455473f",
