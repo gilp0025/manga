@@ -7235,15 +7235,16 @@
     "genres": [
       "comedy",
       "fantasy",
-      "romance"
+      "romance",
+      "isekai"
     ],
-    "id": "mwzrer3ss6u6r",
-    "dateAdded": "2026-11-28",
-    "titleRomaji": "Jishou Akuyaku Reijou na Tsuma no Kansatsu Kiroku.",
     "storage": [
       "laptop",
       "hd"
-    ]
+    ],
+    "id": "mwzrer3ss6u6r",
+    "dateAdded": "2026-11-28",
+    "titleRomaji": "Jishou Akuyaku Reijou na Tsuma no Kansatsu Kiroku."
   },
   {
     "title": "Yell for the Blue Sky",
