@@ -2717,7 +2717,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "197",
-    "titleRomaji": "Hikaru no Go"
+    "titleRomaji": "Hikaru no Go",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "70902db936",
