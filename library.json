@@ -5796,7 +5796,12 @@
     ],
     "id": "63b9c31419",
     "dateAdded": "2026-11-27",
-    "titleRomaji": "Munou na Nana"
+    "titleRomaji": "Munou na Nana",
+    "storage": [
+      "hd",
+      "laptop",
+      "kobo"
+    ]
   },
   {
     "id": "d3db70dd7d",
