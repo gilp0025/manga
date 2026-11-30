@@ -3422,7 +3422,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "8",
-    "titleRomaji": "Kin no Kuni, Mizu no Kuni"
+    "titleRomaji": "Kin no Kuni, Mizu no Kuni",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "fdef7a5f3c",
