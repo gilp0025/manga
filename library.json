@@ -2160,7 +2160,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "26",
-    "titleRomaji": "Agui Kkot"
+    "titleRomaji": "Agui Kkot",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "5ffe67a8cd",
