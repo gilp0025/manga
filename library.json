@@ -4443,7 +4443,10 @@
     "readingStatus": "not-read",
     "dateAdded": "2026-11-27",
     "pubStatus": "ongoing",
-    "titleRomaji": "Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta..."
+    "titleRomaji": "Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta...",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "163d8d4bda",
