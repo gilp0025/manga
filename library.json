@@ -37,17 +37,18 @@
     "rating": 3,
     "genres": [
       "drama",
-      "slice of life"
+      "slice of life",
+      "sports"
+    ],
+    "storage": [
+      "hd"
     ],
     "disability": [
       "mental health"
     ],
     "id": "26a4ab03d4",
     "dateAdded": "2026-11-27",
-    "titleRomaji": "3-gatsu no Lion",
-    "storage": [
-      "hd"
-    ]
+    "titleRomaji": "3-gatsu no Lion"
   },
   {
     "title": "365 Days to the Wedding",
