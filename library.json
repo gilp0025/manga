@@ -2675,23 +2675,28 @@
     ]
   },
   {
-    "id": "72d3c3be69",
-    "title": "High School of the Dead",
-    "author": "Rokukou Tokiwa",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx103674-M11U7zRfZfgF.jpg",
+    "title": "Highschool of the Dead",
+    "author": "Daisuke Satou, Shouji Satou",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30669-LCLtDFVlkA4e.png",
+    "volumes": "7",
+    "chapters": "30",
     "demographic": "shounen",
+    "pubStatus": "cancelled",
+    "readingStatus": "not-read",
     "genres": [
       "romance",
-      "supernatural"
+      "supernatural",
+      "action",
+      "drama",
+      "ecchi",
+      "horror"
     ],
-    "readingStatus": "not-read",
-    "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "1",
-    "titleRomaji": "Shinda Kareshi ga Joushikousei ni Natte Kaettekita",
     "storage": [
       "hd"
-    ]
+    ],
+    "id": "72d3c3be69",
+    "dateAdded": "2026-11-27",
+    "titleRomaji": "Shinda Kareshi ga Joushikousei ni Natte Kaettekita"
   },
   {
     "id": "e2b44f06c3",
