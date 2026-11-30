@@ -558,7 +558,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "20",
-    "titleRomaji": "Another"
+    "titleRomaji": "Another",
+    "storage": [
+      "hd"
+    ]
   },
   {
     "id": "bc95960385",
