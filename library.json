@@ -1837,14 +1837,15 @@
       "drama",
       "romance"
     ],
-    "readingStatus": "not-read",
+    "readingStatus": "read",
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "28",
     "titleRomaji": "Doubt!!",
     "storage": [
       "hd"
-    ]
+    ],
+    "rating": 1
   },
   {
     "title": "Doughnuts under a Crescent Moon",
