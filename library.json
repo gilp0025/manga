@@ -3265,7 +3265,10 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "60",
-    "titleRomaji": "Watashi ga Motete Dousunda"
+    "titleRomaji": "Watashi ga Motete Dousunda",
+    "themes": [
+      "school life"
+    ]
   },
   {
     "id": "7f26b5c346",
