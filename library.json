@@ -4256,28 +4256,31 @@
   },
   {
     "title": "My Hero Academia",
-    "author": "Anri Takahashi",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx97154-F7eF8hnjAPNI.jpg",
-    "volumes": "6",
-    "chapters": "41",
+    "author": "Kouhei Horikoshi",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx85486-INqnYx8gL3eX.jpg",
+    "volumes": "42",
+    "chapters": "432",
     "demographic": "shounen",
     "pubStatus": "finished",
     "readingStatus": "reading",
     "rating": 3,
     "genres": [
       "action",
-      "comedy"
+      "comedy",
+      "adventure",
+      "drama",
+      "fantasy"
     ],
-    "id": "db4a82b587",
-    "dateAdded": "2026-11-27",
-    "titleRomaji": "Boku no Hero Academia: Yuuei Hakusho",
+    "themes": [
+      "superhero"
+    ],
     "storage": [
       "hd"
     ],
+    "id": "db4a82b587",
+    "dateAdded": "2026-11-27",
     "readStart": "Jan 2023",
-    "themes": [
-      "superhero"
-    ]
+    "titleRomaji": "Boku no Hero Academia: Yuuei Hakusho"
   },
   {
     "title": "My Hero Academia - Smash!!",
