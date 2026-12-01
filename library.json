@@ -4265,7 +4265,10 @@
     "storage": [
       "hd"
     ],
-    "readStart": "Jan 2023"
+    "readStart": "Jan 2023",
+    "themes": [
+      "superhero"
+    ]
   },
   {
     "title": "My Hero Academia - Smash!!",
