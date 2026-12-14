@@ -7919,23 +7919,27 @@
     ]
   },
   {
-    "title": "BLAME",
+    "title": "BLAME!",
     "author": "Tsutomu Nihei",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx141020-PUGVjlhtZCbm.jpg",
-    "volumes": "6",
-    "chapters": "1",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30149-YetcNrfacNVj.jpg",
+    "volumes": "10",
+    "chapters": "66",
+    "demographic": "seinen",
     "pubStatus": "finished",
     "readingStatus": "not-read",
     "genres": [
       "action",
-      "sci-fi"
+      "sci-fi",
+      "drama",
+      "horror",
+      "psychological"
+    ],
+    "storage": [
+      "hd"
     ],
     "id": "mwzrx41msw48q",
     "dateAdded": "2026-11-28",
-    "titleRomaji": "BLAME",
-    "storage": [
-      "hd"
-    ]
+    "titleRomaji": "BLAME"
   },
   {
     "title": "BLUE LOCK -EPISODE NAGI-",
