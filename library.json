@@ -5654,7 +5654,7 @@
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx73661-PJX2JcBAUYCx.png",
     "volumes": "37",
     "demographic": "shounen",
-    "pubStatus": "ongoing",
+    "pubStatus": "finished",
     "readingStatus": "not-read",
     "genres": [
       "action",
@@ -5664,7 +5664,8 @@
     ],
     "id": "3fb1d7c077",
     "dateAdded": "2026-11-27",
-    "titleRomaji": "Owari no Seraph"
+    "titleRomaji": "Owari no Seraph",
+    "chapters": "163"
   },
   {
     "id": "adda25a71b",
@@ -5764,7 +5765,7 @@
     "author": "Hiromu Arakawa",
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx55096-xdMg0fzQY52d.png",
     "volumes": "15",
-    "demographic": "shounen",
+    "demographic": "josei",
     "genres": [
       "comedy",
       "drama",
@@ -5774,7 +5775,7 @@
     "dateAdded": "2026-11-27",
     "pubStatus": "finished",
     "chapters": "131",
-    "titleRomaji": "Gin no Saji"
+    "titleRomaji": "Gin no Spoon"
   },
   {
     "id": "06f5199ffa",
