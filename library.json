@@ -4670,22 +4670,22 @@
     ]
   },
   {
-    "id": "7080036f93",
-    "title": "Nodame Cantabile - Opera Hen",
-    "author": "Tomoko Ninomiya",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30419-lT7p72ItXPNK.jpg",
-    "volumes": "25",
-    "demographic": "josei",
+    "title": "The Apothecary Diaries: Maomao's Notes from the Inner Palace",
+    "author": "Minoji Kurata, Natsu Hyuuga",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx113322-gwV3eakaVqZQ.png",
+    "demographic": "seinen",
+    "pubStatus": "ongoing",
+    "readingStatus": "not-read",
     "genres": [
       "comedy",
       "music",
       "romance",
-      "slice of life"
+      "slice of life",
+      "drama",
+      "mystery"
     ],
-    "readingStatus": "not-read",
+    "id": "7080036f93",
     "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "152",
     "titleRomaji": "Nodame Cantabile"
   },
   {
