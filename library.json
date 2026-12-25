@@ -1103,8 +1103,10 @@
     "title": "Blue Period",
     "author": "Tsubasa Yamaguchi",
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx107237-tyQXghsKmE0t.jpg",
+    "volumes": "1",
+    "chapters": "4",
     "demographic": "seinen",
-    "pubStatus": "ongoing",
+    "pubStatus": "finished",
     "readingStatus": "reading",
     "rating": 4,
     "genres": [
