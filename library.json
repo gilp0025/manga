@@ -167,23 +167,23 @@
     ]
   },
   {
-    "id": "175f9e793a",
     "title": "A Couple of Cuckoos",
     "author": "Miki Yoshikawa",
-    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx112024-tz9XJLAlrXgr.jpg",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx114383-U60YIrmC2J4m.jpg",
     "demographic": "shounen",
+    "pubStatus": "ongoing",
+    "readingStatus": "dropped",
     "genres": [
       "comedy",
-      "romance"
+      "romance",
+      "ecchi"
     ],
-    "readingStatus": "dropped",
-    "dateAdded": "2026-11-27",
-    "pubStatus": "finished",
-    "chapters": "1",
-    "titleRomaji": "Kakkou no Iinazuke",
     "storage": [
       "laptop"
-    ]
+    ],
+    "id": "175f9e793a",
+    "dateAdded": "2026-11-27",
+    "titleRomaji": "Kakkou no Iinazuke"
   },
   {
     "title": "A Kiss with a Cat",
