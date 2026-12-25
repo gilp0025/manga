@@ -1102,32 +1102,30 @@
     "title": "Blue Period",
     "author": "Tsubasa Yamaguchi",
     "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx107237-tyQXghsKmE0t.jpg",
-    "volumes": "1",
-    "chapters": "4",
     "demographic": "seinen",
-    "pubStatus": "finished",
+    "pubStatus": "ongoing",
     "readingStatus": "reading",
     "rating": 4,
     "genres": [
       "drama",
       "slice of life"
     ],
-    "id": "bed27e6082",
-    "dateAdded": "2026-11-27",
-    "titleRomaji": "Nigai Kajitsu",
+    "themes": [
+      "art"
+    ],
     "storage": [
-      "hd",
-      "laptop"
+      "laptop",
+      "hd"
+    ],
+    "lgbtq": [
+      "trans"
     ],
     "disability": [
       "mental health"
     ],
-    "themes": [
-      "art"
-    ],
-    "lgbtq": [
-      "trans"
-    ]
+    "id": "bed27e6082",
+    "dateAdded": "2026-11-27",
+    "titleRomaji": "Nigai Kajitsu"
   },
   {
     "id": "4d916f0831",
