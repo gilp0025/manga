@@ -9271,5 +9271,19 @@
     "readingStatus": "not-read",
     "id": "myccq1ayjabm6",
     "dateAdded": "2027-01-01"
+  },
+  {
+    "title": "Therapy Game",
+    "author": "Meguru Hinohara",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx101328-bQyQ3jTVnpyW.png",
+    "volumes": "2",
+    "chapters": "9",
+    "pubStatus": "finished",
+    "readingStatus": "not-read",
+    "genres": [
+      "romance"
+    ],
+    "id": "myccv11vxi6ay",
+    "dateAdded": "2027-01-01"
   }
 ]
