@@ -9318,5 +9318,21 @@
     ],
     "id": "mycd6qs3k8l08",
     "dateAdded": "2027-01-01"
+  },
+  {
+    "title": "Ichi the Witch",
+    "author": "Osamu Nishi, Shiro Usazaki",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx180752-13CVO310XiEs.jpg",
+    "demographic": "shounen",
+    "pubStatus": "ongoing",
+    "readingStatus": "not-read",
+    "genres": [
+      "action",
+      "adventure",
+      "comedy",
+      "fantasy"
+    ],
+    "id": "mycd7a3swugxo",
+    "dateAdded": "2027-01-01"
   }
 ]
